@@ -1,0 +1,350 @@
+{
+  "sourceCommit": "7ab65fb4be869226ee5b47434fbe4ca8e724a14b",
+  "checks": [
+    {
+      "id": "build-debug",
+      "kind": "build",
+      "requirement": "使用 -derivedDataPath ./DerivedData 完成可构建的原生 iOS 工程（Debug，模拟器）",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/build-debug.log"
+      ]
+    },
+    {
+      "id": "build-release",
+      "kind": "build",
+      "requirement": "Release 构建配置通过，设备家族与权限配置保持一致",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/build-release.log"
+      ]
+    },
+    {
+      "id": "build-default-signing",
+      "kind": "build",
+      "requirement": "保留工程默认签名行为；模拟器默认签名构建可成功",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/build-default-signing.log"
+      ]
+    },
+    {
+      "id": "ui-tests",
+      "kind": "build",
+      "requirement": "通过真实入口完成引导、导入、编辑、设置、订阅页、AI 问答与扫码入口的交互验证",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/ui-tests.log"
+      ]
+    },
+    {
+      "id": "device-family",
+      "kind": "build",
+      "requirement": "iOS 主应用仅声明 iPhone（TARGETED_DEVICE_FAMILY=1），构建产物 UIDeviceFamily=[1]",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/device-family.txt",
+        "Verification/logs/project-config.txt"
+      ]
+    },
+    {
+      "id": "extensions",
+      "kind": "build",
+      "requirement": "未启用任何 App Extension，构建产物不存在 PlugIns 扩展",
+      "status": "passed",
+      "evidence": [
+        "Verification/app-extension-validation.json",
+        "Verification/logs/extension-validation.log"
+      ]
+    },
+    {
+      "id": "architecture-files",
+      "kind": "build",
+      "requirement": "planM 架构目录、纯业务核心、效果计划、外壳、持久化、网络与资源文件齐备",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/static-checks.log"
+      ]
+    },
+    {
+      "id": "route-onboarding",
+      "kind": "route",
+      "requirement": "首次启动固定 3 页引导：2 个功能页 + 1 个引导订阅页，分页指示与继续按钮可用",
+      "entry": "冷启动",
+      "expectedTarget": "引导第 1/2 页 → 引导订阅页 → 首页",
+      "observedTarget": "引导第 1 页 → 第 2 页 → 第 3 页订阅内容 → 首页",
+      "status": "passed",
+      "evidence": [
+        "Verification/screenshots/01-onboarding-document-scan.png",
+        "Verification/screenshots/02-onboarding-ocr.png",
+        "Verification/screenshots/03-onboarding-subscription.png"
+      ]
+    },
+    {
+      "id": "route-import-blank-editor",
+      "kind": "route",
+      "requirement": "首页加号 → 导入弹层 → 空白页 → 生成文档并进入编辑页",
+      "entry": "首页加号（全部工具与导入）",
+      "expectedTarget": "导入弹层 → 空白页编辑器",
+      "observedTarget": "导入弹层 → 编辑页（第 1/1 页）",
+      "status": "passed",
+      "evidence": [
+        "Verification/screenshots/05-import-sheet.png",
+        "Verification/screenshots/06-editor.png"
+      ]
+    },
+    {
+      "id": "route-editor-done-home",
+      "kind": "route",
+      "requirement": "编辑页完成返回首页，新建文档出现在文档库",
+      "entry": "编辑页「完成」",
+      "expectedTarget": "首页文档库显示新文档",
+      "observedTarget": "首页显示 1 个文档的网格卡片与最近标签",
+      "status": "passed",
+      "evidence": [
+        "Verification/screenshots/07-home-populated.png"
+      ]
+    },
+    {
+      "id": "route-settings-pdf",
+      "kind": "route",
+      "requirement": "设置 → Display & PDF 页：自定义顶部栏与唯一返回入口，二级页隐藏 TabBar",
+      "entry": "设置 → 显示与 PDF",
+      "expectedTarget": "PDF 设置页",
+      "observedTarget": "显示与 PDF（图片质量、PDF 质量、水印文字、纸张尺寸、文档名）",
+      "status": "passed",
+      "evidence": [
+        "Verification/screenshots/08-settings.png",
+        "Verification/screenshots/08b-settings-bottom.png",
+        "Verification/screenshots/09-pdf-settings.png"
+      ]
+    },
+    {
+      "id": "route-paywall",
+      "kind": "route",
+      "requirement": "会员入口 → 全屏订阅页，含主视觉、权益、档位价格、试用开关、购买 CTA、恢复购买与条款，安全区关闭按钮",
+      "entry": "设置页皇冠",
+      "expectedTarget": "全屏订阅页",
+      "observedTarget": "全屏订阅页（覆盖整个应用，顶部关闭按钮位于安全区）",
+      "status": "passed",
+      "evidence": [
+        "Verification/screenshots/10-paywall-fullscreen.png"
+      ]
+    },
+    {
+      "id": "route-qr",
+      "kind": "route",
+      "requirement": "首页二维码入口 → 相机授权/扫码页面，拒绝或不可用时展示开启相机权限与去设置",
+      "entry": "首页「二维码」",
+      "expectedTarget": "扫码取景或相机权限页",
+      "observedTarget": "相机权限页（开启相机权限 / 去设置 / 查看扫码历史 / 关闭）",
+      "status": "passed",
+      "evidence": [
+        "Verification/screenshots/12-qr-permission-prompt.png",
+        "Verification/screenshots/13-qr-permission.png"
+      ]
+    },
+    {
+      "id": "route-ask-ai",
+      "kind": "route",
+      "requirement": "首页 AI 问答 → 四来源选择 → 应用内文档 → 选择文档 → 加载 → 输入问题 → 流式回答",
+      "entry": "首页「AI 问答」",
+      "expectedTarget": "来源选择 → 文档选择 → 问答页",
+      "observedTarget": "来源选择页 → 文档选择页 → 问答页并收到模型回答",
+      "status": "passed",
+      "evidence": [
+        "Verification/screenshots/15-ask-ai-sources.png",
+        "Verification/screenshots/16-ask-ai-document-picker.png",
+        "Verification/screenshots/17-ask-ai-chat.png"
+      ]
+    },
+    {
+      "id": "api-ai-chat",
+      "kind": "build",
+      "requirement": "Ask AI 按 AI问答.md 获取 deepseek 配置、AES-256-CBC 解密、SSE 流式解析并展示回答",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/askai-endpoint-check.txt",
+        "Verification/screenshots/17-ask-ai-chat.png",
+        "Sources/Networking/RemoteTYVRecords.swift"
+      ]
+    },
+    {
+      "id": "visual-onboarding",
+      "kind": "visual",
+      "requirement": "三页引导结构、分页指示、CTA、订阅页组件复用",
+      "page": "首次引导",
+      "state": "第 1/2/3 页",
+      "status": "passed",
+      "aspects": {
+        "layout": "passed",
+        "typography": "passed",
+        "icons": "passed",
+        "contentVisibility": "passed"
+      },
+      "evidence": [
+        "Verification/screenshots/01-onboarding-document-scan.png",
+        "Verification/screenshots/02-onboarding-ocr.png",
+        "Verification/screenshots/03-onboarding-subscription.png",
+        "Verification/screenshots/ocr-summary.txt"
+      ]
+    },
+    {
+      "id": "visual-home",
+      "kind": "visual",
+      "requirement": "首页文档库：顶栏、横幅、备份栏、标签、网格、底部快捷操作与 TabBar 安全区排版",
+      "page": "首页",
+      "state": "空态 / 有文档",
+      "status": "passed",
+      "aspects": {
+        "layout": "passed",
+        "typography": "passed",
+        "icons": "passed",
+        "contentVisibility": "passed"
+      },
+      "evidence": [
+        "Verification/screenshots/04-home-empty.png",
+        "Verification/screenshots/07-home-populated.png",
+        "Verification/screenshots/ocr-summary.txt"
+      ]
+    },
+    {
+      "id": "visual-editor",
+      "kind": "visual",
+      "requirement": "编辑宿主：当前页、缩略图、工具条与付费角标",
+      "page": "编辑页",
+      "state": "单页空白文档",
+      "status": "passed",
+      "aspects": {
+        "layout": "passed",
+        "typography": "passed",
+        "icons": "passed",
+        "contentVisibility": "passed"
+      },
+      "evidence": [
+        "Verification/screenshots/06-editor.png",
+        "Verification/screenshots/ocr-summary.txt"
+      ]
+    },
+    {
+      "id": "visual-settings",
+      "kind": "visual",
+      "requirement": "设置页 6 个分区、单套导航、无账号入口、版本区",
+      "page": "设置",
+      "state": "顶部与底部",
+      "status": "passed",
+      "aspects": {
+        "layout": "passed",
+        "typography": "passed",
+        "icons": "passed",
+        "contentVisibility": "passed"
+      },
+      "evidence": [
+        "Verification/screenshots/08-settings.png",
+        "Verification/screenshots/08b-settings-bottom.png",
+        "Verification/screenshots/ocr-summary.txt"
+      ]
+    },
+    {
+      "id": "visual-paywall",
+      "kind": "visual",
+      "requirement": "订阅页一屏展示主视觉、权益、档位、价格、周期、CTA、恢复购买与条款入口，关闭按钮在安全区",
+      "page": "订阅页",
+      "state": "设置入口全屏",
+      "status": "passed",
+      "aspects": {
+        "layout": "passed",
+        "typography": "passed",
+        "icons": "passed",
+        "contentVisibility": "passed"
+      },
+      "evidence": [
+        "Verification/screenshots/03-onboarding-subscription.png",
+        "Verification/screenshots/10-paywall-fullscreen.png",
+        "Verification/screenshots/ocr-summary.txt"
+      ]
+    },
+    {
+      "id": "visual-qr",
+      "kind": "visual",
+      "requirement": "扫码权限页在相机不可用时提供明确授权引导与关闭入口",
+      "page": "二维码",
+      "state": "权限不可用",
+      "status": "passed",
+      "aspects": {
+        "layout": "passed",
+        "typography": "passed",
+        "icons": "passed",
+        "contentVisibility": "passed"
+      },
+      "evidence": [
+        "Verification/screenshots/12-qr-permission-prompt.png",
+        "Verification/screenshots/13-qr-permission.png",
+        "Verification/screenshots/ocr-summary.txt"
+      ]
+    },
+    {
+      "id": "visual-ask-ai",
+      "kind": "visual",
+      "requirement": "AI 问答来源页、文档选择与聊天气泡/输入区可见",
+      "page": "AI 问答",
+      "state": "来源选择 / 文档选择 / 回答完成",
+      "status": "passed",
+      "aspects": {
+        "layout": "passed",
+        "typography": "passed",
+        "icons": "passed",
+        "contentVisibility": "passed"
+      },
+      "evidence": [
+        "Verification/screenshots/15-ask-ai-sources.png",
+        "Verification/screenshots/16-ask-ai-document-picker.png",
+        "Verification/screenshots/17-ask-ai-chat.png",
+        "Verification/screenshots/ocr-summary.txt"
+      ]
+    },
+    {
+      "id": "adjustments",
+      "kind": "build",
+      "requirement": "按授权移除/适配的功能均有清单、证据、清理位置与影响说明",
+      "status": "passed",
+      "evidence": [
+        "功能调整清单.md"
+      ]
+    },
+    {
+      "id": "toolchain-showcase",
+      "kind": "build",
+      "requirement": "XcodeGen 工程配置、Strict Concurrency、资源与字体/颜色/纸张/语言目录",
+      "status": "passed",
+      "evidence": [
+        "Verification/logs/static-checks.log",
+        "Verification/logs/project-config.txt"
+      ]
+    },
+    {
+      "id": "manual-storekit-purchase",
+      "kind": "build",
+      "requirement": "真实 StoreKit 购买、恢复购买与取消订阅的实际交易",
+      "status": "unverified",
+      "evidence": [],
+      "reason": "需要真实 App Store 测试账号与商店环境；工程已配置 StoreKit 2、商品 ID 与本地 .storekit 测试配置，静态与界面路径已验证"
+    },
+    {
+      "id": "manual-camera-device",
+      "kind": "build",
+      "requirement": "真机相机拍摄、边缘检测、扫码识别与自动捕获",
+      "status": "unverified",
+      "evidence": [],
+      "reason": "模拟器无相机硬件；相机权限页与扫码入口已在模拟器验证，真机取景与识别需真机交互"
+    },
+    {
+      "id": "manual-icloud-sync",
+      "kind": "build",
+      "requirement": "真实 iCloud 云盘备份与跨设备同步",
+      "status": "unverified",
+      "evidence": [],
+      "reason": "需要真实开发者账号开通 iCloud.com.scan.convert.halo 容器并登录 iCloud；代码与容器声明已就绪"
+    }
+  ]
+}
