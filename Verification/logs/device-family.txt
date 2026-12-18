@@ -1,0 +1,10 @@
+  "UIDeviceFamily" => [
+    0 => 1
+  ]
+  "UIFileSharingEnabled" => true
+  "CFBundleDisplayName" => "PDF扫描"
+  "CFBundleIdentifier" => "com.scan.convert.halo"
+  "MinimumOSVersion" => "16.0"
+  "NSCameraUsageDescription" => "为了使用相机拍摄并扫描文档，请允许访问相机。"
+  "NSPhotoLibraryAddUsageDescription" => "为了将扫描结果保存到相册，请允许添加照片。"
+  "NSPhotoLibraryUsageDescription" => "为了从相册导入图片并扫描文档，请允许访问相册。"

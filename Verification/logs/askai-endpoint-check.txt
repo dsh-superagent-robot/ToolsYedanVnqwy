@@ -1,0 +1,10 @@
+AI 问答接口联调（开发期检查，2026-12-18）
+1. POST http://47.237.120.23:8089/common/security/third-party/config/deepseek
+   - 请求：guid + ts + sign(MD5(guid+ts))
+   - HTTP 200；响应为 32 字节 ASCII 密钥前缀 + Base64 密文
+   - AES-256-CBC 解密后 code=0，data 包含 thirty_party_provider / thirty_party_api_key / thirty_party_default_model（密钥与密钥值不在此记录）
+2. 使用解密得到的 provider、Bearer Token 与默认模型调用 Chat Completions（stream=true）
+   - HTTP 200；SSE 返回 reasoning_content 与 content 增量，最终包含 data: [DONE]
+3. App 内 UI 测试：首页 AI 问答 -> 应用内文档 -> 发送“请用一句话回答：1+1等于几？”
+   - 截图 Verification/screenshots/17-ask-ai-chat.png 显示模型回答（空白文档场景回答“文档内容为空，未提供相关信息…”）
+   - 证明配置获取、签名、AES 解密、SSE 解析与界面展示链路可用

@@ -1,0 +1,72 @@
+{
+  "identifier" : "7A2C6E1F-3B5D-4E8A-9C10-2F4B6D8E0A1C",
+  "nonRenewingSubscriptions" : [ ],
+  "products" : [ ],
+  "settings" : {
+    "_applicationInternalID" : "6846945037",
+    "_developerTeamID" : "",
+    "_failTransactionsEnabled" : false,
+    "_locale" : "zh_CN",
+    "_storefront" : "CHN",
+    "_storeKitErrors" : [ ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21500001",
+      "localizations" : [ ],
+      "name" : "会员订阅",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [ ],
+          "codeOffers" : [ ],
+          "displayPrice" : "7.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6740000001",
+          "introductoryOffer" : {
+            "internalID" : "6740000011",
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P3D"
+          },
+          "localizations" : [
+            {
+              "description" : "每周会员，先享 3 天免费试用",
+              "displayName" : "周会员",
+              "locale" : "zh_CN"
+            }
+          ],
+          "productID" : "com.scan.convert.halo.week.ye",
+          "recurringSubscriptionPeriod" : "P1W",
+          "referenceName" : "Weekly Nebula",
+          "subscriptionGroupID" : "21500001",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [ ],
+          "codeOffers" : [ ],
+          "displayPrice" : "39.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "6740000002",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "年会员，全年无限使用",
+              "displayName" : "年会员",
+              "locale" : "zh_CN"
+            }
+          ],
+          "productID" : "com.scan.convert.halo.year.ye",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Yearly Nebula",
+          "subscriptionGroupID" : "21500001",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

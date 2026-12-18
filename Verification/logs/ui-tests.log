@@ -1,0 +1,23 @@
+Test Case '-[ToolsYedanVnqwyUITests.ToolsYedanVnqwyUITests testOnboardingLibraryEditorSettingsAndPaywall]' started.
+    t =     4.07s Added attachment named '01-onboarding-document-scan'
+    t =     5.53s Added attachment named '02-onboarding-ocr'
+    t =     6.99s Added attachment named '03-onboarding-subscription'
+    t =    10.71s Added attachment named '04-home-empty'
+    t =    12.57s Added attachment named '05-import-sheet'
+    t =    17.51s Added attachment named '06-editor'
+    t =    20.32s Added attachment named '07-home-populated'
+    t =    21.91s Added attachment named '08-settings'
+    t =    24.17s Added attachment named '08b-settings-bottom'
+    t =    29.10s Added attachment named '09-pdf-settings'
+    t =    33.66s Added attachment named '10-paywall-fullscreen'
+    t =    51.31s Added attachment named '12-qr-permission-prompt'
+    t =    51.37s Added attachment named '13-qr-permission'
+    t =    54.16s Added attachment named '14-home-final'
+    t =    57.02s Added attachment named '15-ask-ai-sources'
+    t =    59.88s Added attachment named '16-ask-ai-document-picker'
+    t =    85.01s Added attachment named '17-ask-ai-chat'
+    t =    86.84s Added attachment named '18-home-final'
+Test Case '-[ToolsYedanVnqwyUITests.ToolsYedanVnqwyUITests testOnboardingLibraryEditorSettingsAndPaywall]' passed (87.124 seconds).
+	 Executed 1 test, with 0 failures (0 unexpected) in 87.124 (87.127) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 87.124 (87.128) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 87.124 (87.129) seconds

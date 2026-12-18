@@ -1,0 +1,827 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project ToolsYedanVnqwy.xcodeproj -scheme ToolsYedanVnqwy -configuration Debug -sdk iphonesimulator -destination "generic/platform=iOS Simulator" -derivedDataPath ./DerivedData build
+
+Build settings from command line:
+    SDKROOT = iphonesimulator27.1
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'ToolsYedanVnqwy' in project 'ToolsYedanVnqwy' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/xcstringstool compile --dry-run --output-directory /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Resources/Localizable.xcstrings
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Resources/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch x86_64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -x c -c /dev/null
+
+Build description signature: 4d37d783bfeae763a9a707058f1ee5f1
+Build description path: /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/XCBuildData/4d37d783bfeae763a9a707058f1ee5f1.xcbuilddata
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-e829b21a6f8c9b70876ba0858053c04435d3147121984ba087c28d913653d626.sdkstatcache
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/ToolsYedanVnqwy.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -o /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-e829b21a6f8c9b70876ba0858053c04435d3147121984ba087c28d913653d626.sdkstatcache
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-DebugDylibInstallName-normal-x86_64.txt (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    write-file /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-DebugDylibInstallName-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-DebugDylibPath-normal-x86_64.txt (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    write-file /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.SwiftConstValuesFileList (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    write-file /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/7187679823f38a2a940e0043cdf9d637-common-args.resp (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    write-file /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/7187679823f38a2a940e0043cdf9d637-common-args.resp
+'-std=gnu11' -fmodules -gmodules '-fmodules-cache-path=/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/ModuleCache.noindex' -fpascal-strings -O0 -fno-common '-DDEBUG=1' -fasm-blocks -g -iquote /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-generated-files.hmap -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-own-target-headers.hmap -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-all-target-headers.hmap -iquote /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-project-headers.hmap -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/include -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources-normal/x86_64 -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources/x86_64 -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources -F/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy_const_extract_protocols.json (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    write-file /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.LinkFileList (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    write-file /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.LinkFileList
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources/Entitlements-Simulated.plist (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    write-file /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources/Entitlements-Simulated.plist
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.SwiftFileList (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    write-file /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.SwiftFileList
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy-OutputFileMap.json (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    write-file /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy-OutputFileMap.json
+
+ProcessProductPackaging /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Resources/ToolsYedanVnqwy.entitlements /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app.xcent (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    
+    Entitlements:
+    
+    {
+}
+    
+    builtin-productPackagingUtility /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Resources/ToolsYedanVnqwy.entitlements -entitlements -format xml -o /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app.xcent
+
+ProcessProductPackaging /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Resources/ToolsYedanVnqwy.entitlements /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app-Simulated.xcent (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "87LBBKNAGS.com.scan.convert.halo";
+    "com.apple.developer.icloud-container-identifiers" =     (
+        "iCloud.com.scan.convert.halo"
+    );
+    "com.apple.developer.icloud-services" =     (
+        CloudDocuments
+    );
+    "com.apple.developer.ubiquity-container-identifiers" =     (
+        "iCloud.com.scan.convert.halo"
+    );
+}
+    
+    builtin-productPackagingUtility /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Resources/ToolsYedanVnqwy.entitlements -entitlements -format xml -o /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app-Simulated.xcent
+
+ProcessProductPackagingDER /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app.xcent /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app.xcent.der (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    /usr/bin/derq query -f xml -i /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app.xcent -o /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app.xcent.der --raw
+
+ProcessProductPackagingDER /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app-Simulated.xcent /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app-Simulated.xcent.der (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    /usr/bin/derq query -f xml -i /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app-Simulated.xcent -o /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app-Simulated.xcent.der --raw
+
+CompileAssetCatalogVariant thinned /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Resources/Assets.xcassets (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Resources/Assets.xcassets --compile /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region zh-Hans --target-device iphone --minimum-deployment-target 16.0 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/assetcatalog_generated_info.plist_thinned
+/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/assetcatalog_output/thinned/Assets.car
+
+
+CpResource /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/regions.json /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Resources/regions.json (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Resources/regions.json /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app
+
+CpResource /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/ToolsYedanVnqwy.storekit /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/ToolsYedanVnqwy.storekit (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/ToolsYedanVnqwy.storekit /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app
+
+Ld /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/Binary/__preview.dylib normal x86_64 (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator -install_name @rpath/ToolsYedanVnqwy.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy_dependency_info.dat -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/Binary/__preview.dylib
+
+CpResource /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/languages.json /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Resources/languages.json (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Resources/languages.json /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app
+
+Ld /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/Binary/__preview.dylib normal arm64 (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator -install_name @rpath/ToolsYedanVnqwy.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/ToolsYedanVnqwy_dependency_info.dat -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/Binary/__preview.dylib
+
+CreateUniversalBinary /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/__preview.dylib normal arm64\ x86_64 (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/Binary/__preview.dylib /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/Binary/__preview.dylib -output /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/__preview.dylib
+
+Copy /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/ToolsYedanVnqwy.swiftdoc (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/ToolsYedanVnqwy.swiftdoc /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/ToolsYedanVnqwy.swiftmodule (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/ToolsYedanVnqwy.swiftmodule /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+SwiftDriver ToolsYedanVnqwy normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name ToolsYedanVnqwy -Onone @/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.SwiftFileList -DDEBUG -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator -F /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-e829b21a6f8c9b70876ba0858053c04435d3147121984ba087c28d913653d626.sdkstatcache -output-file-map /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy_const_extract_protocols.json -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-generated-files.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-own-target-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-all-target-headers.hmap -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-project-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources-normal/x86_64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources/x86_64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy-Swift.h -working-directory /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy -experimental-emit-module-separately -disable-cmo
+
+Copy /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/ToolsYedanVnqwy.abi.json (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/ToolsYedanVnqwy.abi.json /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/ToolsYedanVnqwy.swiftsourceinfo (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/ToolsYedanVnqwy.swiftsourceinfo /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+LinkAssetCatalog /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Resources/Assets.xcassets (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-linkAssetCatalog --thinned /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/assetcatalog_output/thinned --thinned-dependencies /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/assetcatalog_generated_info.plist_unthinned --output /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app --plist-output /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/Assets.car (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+note: Emplaced /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/AppIcon76x76@2x~ipad.png (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+note: Emplaced /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/AppIcon60x60@2x.png (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/Info.plist /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Resources/Info.plist (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Resources/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/assetcatalog_generated_info.plist -o /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/Info.plist
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/_AvailabilityInternal-DQFWYBD5Y2DFI7AXVO6ZGE8LI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stddef-1FH0DJUGGATGBQUDK6VSK3UZX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/ptrcheck-US6PHHKMSZLYFOQCNXTOSAAV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/SwiftShims-77T5EC9MYZOPYXP4NGMHS2OD0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdbool-GWZ8NSUZENRA4HWVJQA400Y1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/ptrauth-CI3CI9Z8C6U8EEIDOEG18G1ED.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/_StoreKit_SwiftUI-F761IFUHV77J3T266YOW4U0Q.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/DeveloperToolsSupport-ADOXTYB705V0YMG1F5MJSX8OW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/_Builtin_float-9FWZNKCGGI1AYE13M7FS02AG3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-AZPIHWZRW3MI6A4XYJK1YDC0B.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdarg-BSAQDJMORX18PZUKPXC617ZHI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation1-A58YI9F6PCZPO7JOCD88F220V.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation2-3CG0F0WMEM0BUXA727J4E1AWD.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/_Builtin_limits-17IWME28SXFTHJOINSLC4L12K.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/ExtensionFoundation-1O2AHTX8NIKH73DVLHP8EC0XY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/sys_types-CN9LNGMTX8NVX24VWMWM6GE9S.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdint-48Q3SCQ90ZR1VZ2W1OE5RIJ14.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/_Builtin_tgmath-1YO8ED680DVSMNQ0LWFHYVOZE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/string_h-2HB4VPJFZFM7MFZGV6UAAS5B.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation3-BOL862B3EA37YVP60PI9AT8JL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdatomic-8LPGCSSOF0EJBAR9421CUVPXT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/_Builtin_inttypes-CEUAVYYC51RVUUB89AYEKCMFJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/_Builtin_intrinsics-92DYFJFOEHLGSLWTLNTKRB58M.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/CommonCrypto-2KAVGGSYJPSZX59G4404NCHIZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/Darwin-A68QRF9JYOBQGPPF886CRPQI1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/ObjectiveC-95OSX9OMHZ8B3QXCR2JAW9MIY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/Compression-68ZAEWVR0CSU1WYZU5J9XPMEQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/MachO-6AFAKBQYF4MDBQOBQN0MP3RUZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/simd-DA63UW82I9C2ABUGSX5KGPZB8.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/os_object-5LTLHEQ3YAPDE7TK6X3C17XQ0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/os_workgroup-EKAXT4RJL0YMKHCXGBPC3Q8D4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/Dispatch-7HBAVIN4UDW8Z2JSFDP4JUBW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/CoreFoundation-64GV95CQTSI0FO1VAO41ZD0SA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/dnssd-DGKCWGZC26OFGZ4QKJSB7ET4R.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/XPC-DCZKVLQ4YA67NKJQWYBU7ILGH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/Spatial-6KSHTY33BRZ8HRSQV7QFVVYTX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/os-B3SO8VXHNNDB7B60AJUPOOOAR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/Security-9E0SJM6Q9JT965OBEEMVFIBZF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/CoreAudioTypes-9FDUPMON3YRNZJXTGIXQGLSWW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/CFNetwork-8FOFFBRTK77SR8HL68PP63WAU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/CoreGraphics-7YLBJ7GO8ZWVWVBW3CN7ZN7LJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/CoreAudio-3T02RCZ70LO9CDKW9DPZIX0RF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/Foundation-DAUXLM0GNLC0RFFF95OH76TU4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/ImageIO-D3DU343BWP8VLECGBEKKCWCZK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/CoreText-8LAE29CF91W8UR89QPK7SE7KQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/UIUtilities-AIFMEKHYMK6WPLK4LNO17NI4Z.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/UserNotifications-6PZX8ITIY61DGH46XOPD36W8D.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/_LocationEssentials-33H1KDHGU5WWYG8G68620VDKY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/Network-BEKERH9FQZX1SOL434072C5R9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/DataDetection-8E418FGU1TQ5B3TJVDBC4P0N1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-CYKRTMGU2XRLL0PDN5K3GB4D2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/OpenGLES-2L97HR028X7RVIIYMA5HBKBAJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/CoreMIDI-B0WI63MUH1BEC8WPKR424GJEM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/Accessibility-5IMR9D9CXIO8OLYOL6YTHPI00.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/CoreData-CFZ8JSNX6IKHC750E7ASREK8N.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/OSLog-91FMJ364JXDFC0LK1B7PRMMXF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/BackgroundAssets-BCB9C395YPL5C5P2EE9BF3K4I.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/IOSurface-A3OCKTOQX41V5V4XSJ0T4JUD1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/CoreTransferable-5YFTKOX5NLHL7RE23W0SPCF7X.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/Symbols-EARAP67IKI86CZGS334934C0I.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/CoreLocation-5VMZSO3SFUUJP0ZUC8TWCFMSI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/FileProvider-DSAMZW9D6Q4LPCYZRX6N2PQG1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/LocalAuthentication-6O6TGOWOZZCF605DQU3XFR4CN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/AudioToolbox-3BBKE04NUJAD0SRYEDDKYPLOX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/AVRouting-2VQ962SJ1EPOUIOL02BS1U5MN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/Metal-5UWNH4FJ1QI0TOQNLT3PTNF23.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/CoreMotion-EM9SJIWEMHQ0VGXOV5U9QTTMP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/CloudKit-83ZA3BDSMXHCIM9SJZ1GUOYDG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/CoreVideo-4146F1XOG1JT6F4X5EQTCZWN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/QuartzCore-73W94QZ8C88WQPJO7QGPLYARX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/CoreMedia-9TLC8R4MLLO9R2HI9L395U480.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/Accelerate-7LU9SDAWU9CD49C0HUHOYB2RN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/CoreImage-1CY4B1T12AQ33G3L7W8B45D2K.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/CoreML-9A6XLMQ73HUZ4E292M2F9W8TV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/SwiftUICore-3DRKA3850374GSXTUIDO1GPY7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/MediaToolbox-1CEK1ZBW0JEX39POCBK31X8YO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/VideoToolbox-TY5OQL3V4QKEE6K6GKX00L1A.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/AVFAudio-CV8Z3GKYPFOS45ZGV6WOT62YN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/Vision-F56KBSFDTT7OB094RZCAJ5MZF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/UIKit-5FE5DK99DMP0QJKY0LAQ0WJD9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/AVFoundation-7TOQHD411NNPUO3DCQ3FO4FPF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/Photos-2C2MTQIGZ8IIMD10RF8WTCK3Q.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/StoreKit-EBA3C28IX1QU0LXNVVWSWX0Z5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/MessageUI-3RIXXUQ26PALA7BI7N4NBB8ZL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/SwiftUI-ARPQNB1B99K468N8VGPTT6ZNR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/PDFKit-1RP0ZNU0JG1H5SEREPI7QWPJ0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules/PhotosUI-3NP0DDX9KUQT260X7DQS83E7K.pcm
+
+SwiftCompile normal x86_64 Compiling\ SubscriptionTYVModel.swift,\ TYVLaunchOptions.swift,\ TYVLocations.swift,\ TextAndSignatureTYVView.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/SubscriptionTYVModel.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/TYVLaunchOptions.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Persistence/TYVLocations.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/TextAndSignatureTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/SubscriptionTYVModel.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile SubscriptionTYVModel.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/TYVLaunchOptions.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile TYVLaunchOptions.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Persistence/TYVLocations.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile TYVLocations.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/TextAndSignatureTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile TextAndSignatureTYVView.swift
+
+SwiftCompile normal x86_64 Compiling\ RecordsTYVRecord.swift,\ RecordsTYVRepository.swift,\ RecordsTYVSnapshot.swift,\ RemoteTYVRecords.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/BusinessModels/RecordsTYVRecord.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/BusinessModels/RecordsTYVRepository.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/BusinessModels/RecordsTYVSnapshot.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Networking/RemoteTYVRecords.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/BusinessModels/RecordsTYVRecord.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile RecordsTYVRecord.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/BusinessModels/RecordsTYVRepository.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile RecordsTYVRepository.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/BusinessModels/RecordsTYVSnapshot.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile RecordsTYVSnapshot.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Networking/RemoteTYVRecords.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile RemoteTYVRecords.swift
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ ToolsYedanVnqwy (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftCompile normal x86_64 (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    
+
+/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/ImportTYVSheet.swift:161:9: warning: 'nonisolated(unsafe)' is unnecessary for a constant with 'Sendable' type 'NSLock', consider removing it
+159 |         }
+160 | 
+161 |         nonisolated(unsafe) private let lockTYV = NSLock()
+    |         `- warning: 'nonisolated(unsafe)' is unnecessary for a constant with 'Sendable' type 'NSLock', consider removing it
+162 |         nonisolated(unsafe) private var loadedImagesTYV: [UIImage] = []
+163 |         nonisolated(unsafe) private var hadFailureTYV = false
+SwiftCompile normal x86_64 Compiling\ RecordTYVFileStore.swift,\ RecordsTYVAssembly.swift,\ RecordsTYVChange.swift,\ RecordsTYVFeature.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/ImperativeShell/RecordTYVFileStore.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/ApplicationRoot/RecordsTYVAssembly.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/BusinessModels/RecordsTYVChange.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/ImperativeShell/RecordsTYVFeature.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/ImperativeShell/RecordTYVFileStore.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile RecordTYVFileStore.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/ApplicationRoot/RecordsTYVAssembly.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile RecordsTYVAssembly.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/BusinessModels/RecordsTYVChange.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile RecordsTYVChange.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/ImperativeShell/RecordsTYVFeature.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile RecordsTYVFeature.swift
+
+SwiftCompile normal x86_64 Compiling\ SaveTYVEffect.swift,\ ScannerTYVView.swift,\ SettingsTYVView.swift,\ ShareTYVView.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/PureBusiness/SaveTYVEffect.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/ScannerTYVView.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/SettingsTYVView.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/ShareTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/PureBusiness/SaveTYVEffect.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile SaveTYVEffect.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/ScannerTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile ScannerTYVView.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/SettingsTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile SettingsTYVView.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/ShareTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile ShareTYVView.swift
+
+/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/SettingsTYVView.swift:977:20: warning: main actor-isolated property 'remainingSecondsTYV' can not be referenced from a Sendable closure
+ 953 |     let onCancelTYV: () -> Void
+ 954 |     @EnvironmentObject private var subscriptionTYV: SubscriptionTYVModel
+ 955 |     @State private var remainingSecondsTYV = 15 * 60
+     |                        `- note: property declared here
+ 956 |     @State private var timerTYV: Timer?
+ 957 | 
+     :
+ 975 |         .onAppear {
+ 976 |             timerTYV = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { _ in
+ 977 |                 if remainingSecondsTYV > 0 { remainingSecondsTYV -= 1 }
+     |                    `- warning: main actor-isolated property 'remainingSecondsTYV' can not be referenced from a Sendable closure
+ 978 |             }
+ 979 |         }
+
+/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/SettingsTYVView.swift:977:46: warning: main actor-isolated property 'remainingSecondsTYV' can not be mutated from a Sendable closure
+ 953 |     let onCancelTYV: () -> Void
+ 954 |     @EnvironmentObject private var subscriptionTYV: SubscriptionTYVModel
+ 955 |     @State private var remainingSecondsTYV = 15 * 60
+     |                        `- note: mutation of this property is only permitted within the actor
+ 956 |     @State private var timerTYV: Timer?
+ 957 | 
+     :
+ 975 |         .onAppear {
+ 976 |             timerTYV = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { _ in
+ 977 |                 if remainingSecondsTYV > 0 { remainingSecondsTYV -= 1 }
+     |                                              `- warning: main actor-isolated property 'remainingSecondsTYV' can not be mutated from a Sendable closure
+ 978 |             }
+ 979 |         }
+SwiftCompile normal x86_64 Compiling\ FunctionalTYVCore.swift,\ IDCardTYVView.swift,\ ImageTYVRenderer.swift,\ ImportTYVSheet.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/EffectPlans/FunctionalTYVCore.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/IDCardTYVView.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/ImperativeShell/ImageTYVRenderer.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/ImportTYVSheet.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/ImperativeShell/ImageTYVRenderer.swift:298:13: warning: initialization of immutable value 'croppedTYV' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+296 |         guard let sourceTYV = imageTYV(forTYVPage: pageTYV) else { return nil }
+297 |         let rotatedTYV = rotatedImageTYV(sourceTYV, degreesTYV: pageTYV.rotation)
+298 |         let croppedTYV = croppedImageTYV(rotatedTYV, quadTYV: pageTYV.cropPoints)
+    |             `- warning: initialization of immutable value 'croppedTYV' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+299 |         let filteredTYV = filteredImageTYV(rotatedTYV, filterIDTYV: pageTYV.filterID, brightnessTYV: pageTYV.brightness, contrastTYV: pageTYV.contrast)
+300 |         let erasedTYV = applyingEraserTYV(filteredTYV, strokesTYV: pageTYV.eraseStrokes)
+
+/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/ImperativeShell/ImageTYVRenderer.swift:427:63: warning: conditional downcast from '[VNRecognizedTextObservation]?' to '[VNRecognizedTextObservation]' does nothing
+425 |                 do {
+426 |                     try handlerTYV.perform([requestTYV])
+427 |                     let observationsTYV = (requestTYV.results as? [VNRecognizedTextObservation]) ?? []
+    |                                                               `- warning: conditional downcast from '[VNRecognizedTextObservation]?' to '[VNRecognizedTextObservation]' does nothing
+428 |                     let textTYV = observationsTYV.compactMap { $0.topCandidates(1).first?.string }.joined(separator: "\n")
+429 |                     continuationTYV.resume(returning: textTYV)
+
+/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/ImperativeShell/ImageTYVRenderer.swift:449:68: warning: conditional downcast from '[VNRectangleObservation]?' to '[VNRectangleObservation]' does nothing
+447 |                 do {
+448 |                     try handlerTYV.perform([requestTYV])
+449 |                     guard let observationTYV = (requestTYV.results as? [VNRectangleObservation])?.max(by: {
+    |                                                                    `- warning: conditional downcast from '[VNRectangleObservation]?' to '[VNRectangleObservation]' does nothing
+450 |                         $0.boundingBox.width * $0.boundingBox.height < $1.boundingBox.width * $1.boundingBox.height
+451 |                     }), observationTYV.boundingBox.width * observationTYV.boundingBox.height > 0.12 else {
+
+/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/ImportTYVSheet.swift:161:9: warning: 'nonisolated(unsafe)' is unnecessary for a constant with 'Sendable' type 'NSLock', consider removing it
+159 |         }
+160 | 
+161 |         nonisolated(unsafe) private let lockTYV = NSLock()
+    |         `- warning: 'nonisolated(unsafe)' is unnecessary for a constant with 'Sendable' type 'NSLock', consider removing it
+162 |         nonisolated(unsafe) private var loadedImagesTYV: [UIImage] = []
+163 |         nonisolated(unsafe) private var hadFailureTYV = false
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/EffectPlans/FunctionalTYVCore.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile FunctionalTYVCore.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/IDCardTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile IDCardTYVView.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/ImperativeShell/ImageTYVRenderer.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile ImageTYVRenderer.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/ImportTYVSheet.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile ImportTYVSheet.swift
+
+SwiftCompile normal x86_64 Compiling\ ThemeTYV.swift,\ ToolsTYVView.swift,\ ToolsYedanVnqwyApp.swift,\ GeneratedAssetSymbols.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/ThemeTYV.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/ToolsTYVView.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/ApplicationRoot/ToolsYedanVnqwyApp.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/ThemeTYV.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile ThemeTYV.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/ToolsTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile ToolsTYVView.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/ApplicationRoot/ToolsYedanVnqwyApp.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile ToolsYedanVnqwyApp.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile GeneratedAssetSymbols.swift
+
+SwiftCompile normal x86_64 Compiling\ MainTYVShellView.swift,\ OCRTYVView.swift,\ OnboardingTYVView.swift,\ PagingReorderTYVView.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/MainTYVShellView.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/OCRTYVView.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/OnboardingTYVView.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/PagingReorderTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/MainTYVShellView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile MainTYVShellView.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/OCRTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile OCRTYVView.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/OnboardingTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile OnboardingTYVView.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/PagingReorderTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile PagingReorderTYVView.swift
+
+SwiftCompile normal x86_64 Compiling\ ExportTYVModels.swift,\ FeatureTYVAPI.swift,\ FileTYVStorage.swift,\ FilterTYVView.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/BusinessModels/ExportTYVModels.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/BusinessModels/FeatureTYVAPI.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Persistence/FileTYVStorage.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/FilterTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/BusinessModels/ExportTYVModels.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile ExportTYVModels.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/BusinessModels/FeatureTYVAPI.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile FeatureTYVAPI.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Persistence/FileTYVStorage.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile FileTYVStorage.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/FilterTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile FilterTYVView.swift
+
+SwiftCompile normal x86_64 Compiling\ PaywallTYVView.swift,\ PreferencesTYV.swift,\ PreviewTYVWorkspace.swift,\ QRCodeTYVView.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/PaywallTYVView.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/PreferencesTYV.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/PreviewTYVWorkspace.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/QRCodeTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/PaywallTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile PaywallTYVView.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/PreferencesTYV.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile PreferencesTYV.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/PreviewTYVWorkspace.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile PreviewTYVWorkspace.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/QRCodeTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile QRCodeTYVView.swift
+
+SwiftCompile normal x86_64 Compiling\ BootstrapTYVScreen.swift,\ CatalogTYV.swift,\ CloudTYVView.swift,\ CropTYVView.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/BootstrapTYVScreen.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/BusinessModels/CatalogTYV.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/CloudTYVView.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/CropTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/BootstrapTYVScreen.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile BootstrapTYVScreen.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/BusinessModels/CatalogTYV.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile CatalogTYV.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/CloudTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile CloudTYVView.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/CropTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile CropTYVView.swift
+
+SwiftCompile normal x86_64 Compiling\ AppTYVActions.swift,\ AppTYVError.swift,\ AppTYVModel.swift,\ AskAIServiceTYV.swift,\ AskAITYVView.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/AppTYVActions.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/BusinessModels/AppTYVError.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/AppTYVModel.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Networking/AskAIServiceTYV.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/AskAITYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/AppTYVModel.swift:286:19: warning: result of call to 'updateDocumentTYV' is unused [#NoUsage]
+284 |                 documentTYV.pages.append(RecordTYVPage(imageFileName: fileNameTYV, originalFileName: fileNameTYV, cropPoints: RecordTYVPoint.unitSquare))
+285 |             }
+286 |             await updateDocumentTYV(documentTYV)
+    |                   `- warning: result of call to 'updateDocumentTYV' is unused [#NoUsage]
+287 |         } else {
+288 |             await createDocumentFromImagesTYV(imagesTYV, fromGalleryTYV: false)
+
+/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Networking/AskAIServiceTYV.swift:20:31: warning: capture of 'payloadTYV' with non-Sendable type '[String : Any]' in a '@Sendable' closure [#SendableClosureCaptures]
+ 18 |         payloadTYV["ts"] = Int(Date().timeIntervalSince1970)
+ 19 |         queueTYV.async {
+ 20 |             recordsTYV.append(payloadTYV)
+    |                               `- warning: capture of 'payloadTYV' with non-Sendable type '[String : Any]' in a '@Sendable' closure [#SendableClosureCaptures]
+ 21 |             if recordsTYV.count > 500 { recordsTYV.removeFirst(recordsTYV.count - 500) }
+ 22 |             if let dataTYV = try? JSONSerialization.data(withJSONObject: recordsTYV, options: [.prettyPrinted]) {
+
+/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Networking/AskAIServiceTYV.swift:20:31: warning: reference to captured var 'payloadTYV' in concurrently-executing code [#SendableClosureCaptures]
+ 18 |         payloadTYV["ts"] = Int(Date().timeIntervalSince1970)
+ 19 |         queueTYV.async {
+ 20 |             recordsTYV.append(payloadTYV)
+    |                               `- warning: reference to captured var 'payloadTYV' in concurrently-executing code [#SendableClosureCaptures]
+ 21 |             if recordsTYV.count > 500 { recordsTYV.removeFirst(recordsTYV.count - 500) }
+ 22 |             if let dataTYV = try? JSONSerialization.data(withJSONObject: recordsTYV, options: [.prettyPrinted]) {
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+[#SendableClosureCaptures]: <https://docs.swift.org/compiler/documentation/diagnostics/sendable-closure-captures>
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/AppTYVActions.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile AppTYVActions.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/BusinessModels/AppTYVError.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile AppTYVError.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/AppTYVModel.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile AppTYVModel.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Networking/AskAIServiceTYV.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile AskAIServiceTYV.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/AskAITYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile AskAITYVView.swift
+
+SwiftCompile normal x86_64 Compiling\ DiskTYVEnvelope.swift,\ EditTYVRules.swift,\ EditorTYVScreen.swift,\ EraserTYVView.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Persistence/DiskTYVEnvelope.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/BusinessModels/EditTYVRules.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/EditorTYVScreen.swift /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/EraserTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Persistence/DiskTYVEnvelope.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile DiskTYVEnvelope.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/BusinessModels/EditTYVRules.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile EditTYVRules.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/EditorTYVScreen.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile EditorTYVScreen.swift
+
+SwiftCompile normal x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/Sources/Presentation/EraserTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-SwiftPerFileCompile EraserTYVView.swift
+
+SwiftDriverJobDiscovery normal x86_64 Compiling RecordsTYVRecord.swift, RecordsTYVRepository.swift, RecordsTYVSnapshot.swift, RemoteTYVRecords.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling RecordTYVFileStore.swift, RecordsTYVAssembly.swift, RecordsTYVChange.swift, RecordsTYVFeature.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling ExportTYVModels.swift, FeatureTYVAPI.swift, FileTYVStorage.swift, FilterTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling ThemeTYV.swift, ToolsTYVView.swift, ToolsYedanVnqwyApp.swift, GeneratedAssetSymbols.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling BootstrapTYVScreen.swift, CatalogTYV.swift, CloudTYVView.swift, CropTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling FunctionalTYVCore.swift, IDCardTYVView.swift, ImageTYVRenderer.swift, ImportTYVSheet.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling SubscriptionTYVModel.swift, TYVLaunchOptions.swift, TYVLocations.swift, TextAndSignatureTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling AppTYVActions.swift, AppTYVError.swift, AppTYVModel.swift, AskAIServiceTYV.swift, AskAITYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for ToolsYedanVnqwy (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftDriver\ Compilation\ Requirements ToolsYedanVnqwy normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name ToolsYedanVnqwy -Onone @/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.SwiftFileList -DDEBUG -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator -F /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-e829b21a6f8c9b70876ba0858053c04435d3147121984ba087c28d913653d626.sdkstatcache -output-file-map /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy_const_extract_protocols.json -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-generated-files.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-own-target-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-all-target-headers.hmap -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-project-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources-normal/x86_64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources/x86_64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy-Swift.h -working-directory /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy -experimental-emit-module-separately -disable-cmo
+
+SwiftMergeGeneratedHeaders /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources/ToolsYedanVnqwy-Swift.h /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/ToolsYedanVnqwy-Swift.h /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy-Swift.h (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-swiftHeaderTool -arch arm64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/ToolsYedanVnqwy-Swift.h -arch x86_64 /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy-Swift.h -o /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources/ToolsYedanVnqwy-Swift.h
+
+Copy /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.swiftmodule (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.swiftmodule /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.swiftmodule/x86_64-apple-ios-simulator.abi.json /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.abi.json (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.abi.json /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.swiftdoc (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.swiftdoc /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.swiftsourceinfo (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.swiftsourceinfo /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+Ld /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/Binary/ToolsYedanVnqwy.debug.dylib normal arm64 (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator -filelist /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/ToolsYedanVnqwy.LinkFileList -install_name @rpath/ToolsYedanVnqwy.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/ToolsYedanVnqwy_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/ToolsYedanVnqwy_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/ToolsYedanVnqwy.swiftmodule -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -Xlinker -no_adhoc_codesign -o /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/Binary/ToolsYedanVnqwy.debug.dylib
+
+ScanDependencies /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy_vers.o /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources/ToolsYedanVnqwy_vers.c normal x86_64 c com.apple.compilers.llvm.clang.1_0.compiler (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    
+    Using response file: /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/7187679823f38a2a940e0043cdf9d637-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy_vers.o.scan -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x c -ivfsstatcache /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-e829b21a6f8c9b70876ba0858053c04435d3147121984ba087c28d913653d626.sdkstatcache -target x86_64-apple-ios16.0-simulator -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Werror\=deprecated-objc-isa-usage -Werror\=objc-root-class -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-implicit-fallthrough -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -fstrict-aliasing -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability -index-store-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Index.noindex/DataStore @/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/7187679823f38a2a940e0043cdf9d637-common-args.resp -MMD -MT dependencies -MF /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy_vers.d --serialize-diagnostics /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy_vers.dia -c /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources/ToolsYedanVnqwy_vers.c -o /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy_vers.o -index-unit-output-path /ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy_vers.o
+
+CompileC /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy_vers.o /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources/ToolsYedanVnqwy_vers.c normal x86_64 c com.apple.compilers.llvm.clang.1_0.compiler (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    
+    Using response file: /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/7187679823f38a2a940e0043cdf9d637-common-args.resp
+    
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x c -ivfsstatcache /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-e829b21a6f8c9b70876ba0858053c04435d3147121984ba087c28d913653d626.sdkstatcache -target x86_64-apple-ios16.0-simulator -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Werror\=deprecated-objc-isa-usage -Werror\=objc-root-class -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-implicit-fallthrough -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -fstrict-aliasing -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability -index-store-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Index.noindex/DataStore @/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/7187679823f38a2a940e0043cdf9d637-common-args.resp -MMD -MT dependencies -MF /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy_vers.d --serialize-diagnostics /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy_vers.dia -c /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources/ToolsYedanVnqwy_vers.c -o /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy_vers.o -index-unit-output-path /ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy_vers.o
+
+SwiftDriverJobDiscovery normal x86_64 Compiling MainTYVShellView.swift, OCRTYVView.swift, OnboardingTYVView.swift, PagingReorderTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+ConstructStubExecutorLinkFileList /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-ExecutorLinkFileList-normal-arm64.txt (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    construct-stub-executor-link-file-list /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/Binary/ToolsYedanVnqwy.debug.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling DiskTYVEnvelope.swift, EditTYVRules.swift, EditorTYVScreen.swift, EraserTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling PaywallTYVView.swift, PreferencesTYV.swift, PreviewTYVWorkspace.swift, QRCodeTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling SaveTYVEffect.swift, ScannerTYVView.swift, SettingsTYVView.swift, ShareTYVView.swift (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+SwiftDriver\ Compilation ToolsYedanVnqwy normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name ToolsYedanVnqwy -Onone @/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.SwiftFileList -DDEBUG -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator -F /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-e829b21a6f8c9b70876ba0858053c04435d3147121984ba087c28d913653d626.sdkstatcache -output-file-map /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy_const_extract_protocols.json -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-generated-files.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-own-target-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-all-target-headers.hmap -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-project-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources-normal/x86_64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources/x86_64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy-Swift.h -working-directory /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/Binary/ToolsYedanVnqwy.debug.dylib normal x86_64 (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator -filelist /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.LinkFileList -install_name @rpath/ToolsYedanVnqwy.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.swiftmodule -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -Xlinker -no_adhoc_codesign -o /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/Binary/ToolsYedanVnqwy.debug.dylib
+
+ConstructStubExecutorLinkFileList /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-ExecutorLinkFileList-normal-x86_64.txt (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    construct-stub-executor-link-file-list /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/Binary/ToolsYedanVnqwy.debug.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+
+CreateUniversalBinary /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/ToolsYedanVnqwy.debug.dylib normal arm64\ x86_64 (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/Binary/ToolsYedanVnqwy.debug.dylib /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/Binary/ToolsYedanVnqwy.debug.dylib -output /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/ToolsYedanVnqwy.debug.dylib
+
+Ld /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/Binary/ToolsYedanVnqwy normal x86_64 (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-ExecutorLinkFileList-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app-Simulated.xcent.der /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/Binary/ToolsYedanVnqwy.debug.dylib -Xlinker -no_adhoc_codesign -o /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/Binary/ToolsYedanVnqwy
+
+Ld /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/Binary/ToolsYedanVnqwy normal arm64 (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy-ExecutorLinkFileList-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app-Simulated.xcent.der /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/Binary/ToolsYedanVnqwy.debug.dylib -Xlinker -no_adhoc_codesign -o /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/Binary/ToolsYedanVnqwy
+
+CreateUniversalBinary /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/ToolsYedanVnqwy normal arm64\ x86_64 (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/Binary/ToolsYedanVnqwy /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/Binary/ToolsYedanVnqwy -output /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/ToolsYedanVnqwy
+
+CopySwiftLibs /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/ToolsYedanVnqwy.debug.dylib --scan-folder /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/Frameworks --scan-folder /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/PlugIns --scan-folder /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/SystemExtensions --scan-folder /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.1.266.1.Gv3K62/Metal.xctoolchain --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+
+ExtractAppIntentsMetadata (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.1.266.1.Gv3K62/Metal.xctoolchain --module-name ToolsYedanVnqwy --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk --xcode-version 27A9275 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.scan.convert.halo --output /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app --target-triple arm64-apple-ios16.0-simulator --target-triple x86_64-apple-ios16.0-simulator --binary-file /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/ToolsYedanVnqwy --dependency-file /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/ToolsYedanVnqwy_dependency_info.dat --dependency-file /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy_dependency_info.dat --stringsdata-file /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/ToolsYedanVnqwy.SwiftFileList --source-file-list /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.SwiftFileList --metadata-file-list /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.DependencyMetadataFileList --static-metadata-file-list /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.DependencyStaticMetadataFileList --swift-const-vals-list /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/arm64/ToolsYedanVnqwy.SwiftConstValuesFileList --swift-const-vals-list /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/Objects-normal/x86_64/ToolsYedanVnqwy.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-12-18 19:29:27.994 appintentsmetadataprocessor[26566:24319858] Starting appintentsmetadataprocessor export
+2026-12-18 19:29:27.995 appintentsmetadataprocessor[26566:24319858] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+
+CodeSign /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/ToolsYedanVnqwy.debug.dylib (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/ToolsYedanVnqwy.debug.dylib
+
+CodeSign /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/__preview.dylib (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app/__preview.dylib
+
+CodeSign /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --entitlements /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ToolsYedanVnqwy.build/Debug-iphonesimulator/ToolsYedanVnqwy.build/ToolsYedanVnqwy.app.xcent --timestamp\=none --generate-entitlement-der /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app
+
+Validate /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app (in target 'ToolsYedanVnqwy' from project 'ToolsYedanVnqwy')
+    cd /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy
+    builtin-validationUtility /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app -shallow-bundle -infoplist-subpath Info.plist
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/ToolsYedanVnqwy/DerivedData/SDKExplicitPrecompiledModules
+
+** BUILD SUCCEEDED **
+

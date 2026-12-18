@@ -1,0 +1,26 @@
+# project.yml settings
+6:  deploymentTarget:
+13:    PRODUCT_BUNDLE_IDENTIFIER: com.scan.convert.halo
+18:    SWIFT_VERSION: "6.0"
+19:    SWIFT_STRICT_CONCURRENCY: complete
+22:    TARGETED_DEVICE_FAMILY: "1"
+36:        INFOPLIST_FILE: Sources/Resources/Info.plist
+37:        CODE_SIGN_ENTITLEMENTS: Sources/Resources/ToolsYedanVnqwy.entitlements
+39:        TARGETED_DEVICE_FAMILY: "1"
+40:        GENERATE_INFOPLIST_FILE: false
+41:        CODE_SIGN_STYLE: Automatic
+102:        TARGETED_DEVICE_FAMILY: "1"
+103:        GENERATE_INFOPLIST_FILE: true
+
+# signing / family in generated project (app + UI test targets)
+495:				TARGETED_DEVICE_FAMILY = 1;
+510:				TARGETED_DEVICE_FAMILY = 1;
+576:				TARGETED_DEVICE_FAMILY = 1;
+592:				TARGETED_DEVICE_FAMILY = 1;
+612:				TARGETED_DEVICE_FAMILY = 1;
+684:				TARGETED_DEVICE_FAMILY = 1;
+
+# built app PlugIns
+
+# built app UIDeviceFamily
+[1]

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "status": "passed",
+  "app": "DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app",
+  "mainBundleId": "com.scan.convert.halo",
+  "expectedMainBundleId": "com.scan.convert.halo",
+  "mainDeviceFamily": [
+    1
+  ],
+  "extensions": [],
+  "errors": []
+}

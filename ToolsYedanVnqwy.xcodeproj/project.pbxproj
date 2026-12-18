@@ -1,0 +1,722 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05F91C539DA915FF706B3D65 /* PaywallTYVView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0D09D990D38AD69013E294B /* PaywallTYVView.swift */; };
+		07EAC55C59518049B421E481 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = BCDA7002B60C1F837F0FC06A /* Localizable.xcstrings */; };
+		085FD50C7F75AF17EE5706D9 /* FilterTYVView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D880F8B8419E0B3EBD92F9DF /* FilterTYVView.swift */; };
+		09B69625FD351DAE7F0EE335 /* ShareTYVView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B35DF9E1A6A63E8A6BA6FB81 /* ShareTYVView.swift */; };
+		0A4FE34AD5143730BCA4A4C5 /* QRCodeTYVView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B64086AA84BA907D962989B /* QRCodeTYVView.swift */; };
+		0A69567BAA054E6F2253F13F /* ImageTYVRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F697E0D58573917AAAEAD59A /* ImageTYVRenderer.swift */; };
+		100268E378FD9798AD40EC24 /* RecordsTYVRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 691FBC27A221B8B0DAAE1D02 /* RecordsTYVRecord.swift */; };
+		15494FDD2C9D78D7F100C896 /* SubscriptionTYVModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B69FB8E1BFF0C736BC51733 /* SubscriptionTYVModel.swift */; };
+		15934338139EC9E2920A4D76 /* AppTYVError.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD7155DDA4EE794A8F718604 /* AppTYVError.swift */; };
+		17794EC54695D3FD709D15BC /* AppTYVActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57EBC7B3FA54E99669751033 /* AppTYVActions.swift */; };
+		19B97D2E6841B938E24F0436 /* RecordsTYVAssembly.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AD1731A8BAB3CAC20031061 /* RecordsTYVAssembly.swift */; };
+		1A67B59B4F816CED396E8425 /* SaveTYVEffect.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4D8FC1D2FF901D1CA8F42E4 /* SaveTYVEffect.swift */; };
+		1D9594DEE1587E8526D8AE7B /* ThemeTYV.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6EA0AE901284A1304B0ECD8 /* ThemeTYV.swift */; };
+		1EFDE7D34AD860FBB2033BB1 /* RecordsTYVSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5336C94973470618BE073C4C /* RecordsTYVSnapshot.swift */; };
+		222C075A5FFC1D9DF03FA2D5 /* FeatureTYVAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BDE484A81ABEC77748DC93A /* FeatureTYVAPI.swift */; };
+		2437B0C7C536FF754CE328E8 /* regions.json in Resources */ = {isa = PBXBuildFile; fileRef = 127D39085C54428E9EE0A49F /* regions.json */; };
+		2F5F924AC0A8997804370C83 /* OCRTYVView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83B6CE554F188999D1366057 /* OCRTYVView.swift */; };
+		3BF32F56D334B4C977796CD6 /* BootstrapTYVScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07358333BF14C35C9AE21ED1 /* BootstrapTYVScreen.swift */; };
+		3CBAFE8FF7ED8058392B3536 /* AskAITYVView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECE18DC5C7B047D6D2725A15 /* AskAITYVView.swift */; };
+		3CE3F112F1E4980021AE3A49 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4A1D5E2940C7C83C5C4CF010 /* Assets.xcassets */; };
+		407FB01B2D01F88A7C82A6D4 /* SettingsTYVView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C76DB3520D50E2918EEA7B9C /* SettingsTYVView.swift */; };
+		44432BFB0F2B96D8A642FA86 /* PreferencesTYV.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85D0539006956F28D255830B /* PreferencesTYV.swift */; };
+		491ABFF1DAEA902B1F9721E3 /* EraserTYVView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90D37342D2D1364F3D184D54 /* EraserTYVView.swift */; };
+		4A2D89E5999E5519694FDAE6 /* ToolsYedanVnqwyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9797EA58AF95CBF1A245A6D /* ToolsYedanVnqwyApp.swift */; };
+		4DFDC062C97D255D58CE5AE1 /* CatalogTYV.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03EA72C6E54FE74F4B4BC8B0 /* CatalogTYV.swift */; };
+		52D34717FFA4AD2DBBDB7B47 /* TYVLaunchOptions.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4F2AEE63F4175ED6A99A470 /* TYVLaunchOptions.swift */; };
+		69B5864ABAE2D3EC4B5A73D1 /* RecordTYVFileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEE40940BD722C6B4DF61D8D /* RecordTYVFileStore.swift */; };
+		6D560E82E231E74EEE67DC41 /* languages.json in Resources */ = {isa = PBXBuildFile; fileRef = B7A1185D7D46102008BF88C5 /* languages.json */; };
+		6E45AE259CA65F920233E805 /* ToolsYedanVnqwyUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AFB78514D0E3AB4119306D1 /* ToolsYedanVnqwyUITests.swift */; };
+		72B12C28E238E51FE76EDF56 /* ScannerTYVView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 762EA7863D169DC2CAB37839 /* ScannerTYVView.swift */; };
+		76CE111079B92BBF940D8F94 /* DiskTYVEnvelope.swift in Sources */ = {isa = PBXBuildFile; fileRef = B607F9ED67A5F0C89DB79EC8 /* DiskTYVEnvelope.swift */; };
+		7D8F743FAA81D2B48ECA880D /* IDCardTYVView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD8F91EB0A06C7616DF14ED6 /* IDCardTYVView.swift */; };
+		81C7D3D6B07B516A27CEFAE6 /* colors.plist in Resources */ = {isa = PBXBuildFile; fileRef = E25E6DBAF7B147F66A1E3057 /* colors.plist */; };
+		870B4C8A05C9901D8477A6DC /* FunctionalTYVCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 870EB73FE3C87AA61CCBA39A /* FunctionalTYVCore.swift */; };
+		87157752017A21EF5B99A50D /* RecordsTYVRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = A13702DD1DBD741B96EDDB2D /* RecordsTYVRepository.swift */; };
+		8B0E324136B7B97449538B2D /* RecordsTYVChange.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FC376AE5EBD07FD237A5CDC /* RecordsTYVChange.swift */; };
+		8D868E244511AF9D6CFF808E /* ExportTYVModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CD668F67B3486E93D83137F /* ExportTYVModels.swift */; };
+		91ADEFE36AC2A2FA5AA805FD /* ToolsYedanVnqwy.storekit in Resources */ = {isa = PBXBuildFile; fileRef = F9C0B0D0CE7E10ADB21EADBF /* ToolsYedanVnqwy.storekit */; };
+		943FDDBA98DF2DA0A2733137 /* MainTYVShellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 861C42A7CB587B42B9702DA9 /* MainTYVShellView.swift */; };
+		95384C048DDA376EAC17B223 /* RemoteTYVRecords.swift in Sources */ = {isa = PBXBuildFile; fileRef = E93F4719FB9117BC6C0AAA79 /* RemoteTYVRecords.swift */; };
+		98AA965675ED237907822815 /* PreviewTYVWorkspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8A3F182D7EBBAA2C34EBE09 /* PreviewTYVWorkspace.swift */; };
+		99DBE2E3EA1F772982240981 /* PagingReorderTYVView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F71E60766FAC0C1695B3CD5 /* PagingReorderTYVView.swift */; };
+		9B15730EF9D813CE710E6CFA /* TextAndSignatureTYVView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7721CECF3708CCF437177165 /* TextAndSignatureTYVView.swift */; };
+		A7656E9144FD64A74E052C3F /* RecordsTYVFeature.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E7F1E09A833FC9FF2A9CF37 /* RecordsTYVFeature.swift */; };
+		AA384273D628D4A0C3FDCAC8 /* fonts.plist in Resources */ = {isa = PBXBuildFile; fileRef = 7E81457C6EB182E5D7E86EFA /* fonts.plist */; };
+		BF4744B4A16E85BDE0640932 /* ImportTYVSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 924267DDF19389A598B1572D /* ImportTYVSheet.swift */; };
+		C5040B149426F4F2B47EC636 /* EditTYVRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00A64DBFDEF59027616B0B1C /* EditTYVRules.swift */; };
+		C6CDFEC702BDFA4B25EA7EE9 /* EditorTYVScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C8ADC815D4F7BD7AB15A8C3 /* EditorTYVScreen.swift */; };
+		C87DEE7F9EFE82C6F14FE788 /* ToolsTYVView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F51DFA0C22A5A21BE0E12C0F /* ToolsTYVView.swift */; };
+		C9A6D02C86FFF1F732ADDDBE /* OnboardingTYVView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D6F9FD130CFFE1D664D02D /* OnboardingTYVView.swift */; };
+		D5DA438E7BDC21911FF03050 /* FileTYVStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5B3D63C213B3773B4E30D93 /* FileTYVStorage.swift */; };
+		DBAFCE86F3A79DD471C748EB /* AskAIServiceTYV.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26771935B141DA93D8091F51 /* AskAIServiceTYV.swift */; };
+		DCBE04A26CFC7CD1072D89C4 /* AppTYVModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C96F1684CF3C83FE698B72A /* AppTYVModel.swift */; };
+		DE87908634FCAE0D48F064A7 /* CropTYVView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E226384840315D4C919BF8D /* CropTYVView.swift */; };
+		E58337C46BD7B7C43AC6DE5B /* TYVLocations.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAFFF2C55BDCE76C14C1AEB4 /* TYVLocations.swift */; };
+		E723168D96C221A937644CB9 /* CloudTYVView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 231B7759027BA8D79A850909 /* CloudTYVView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3F9B9F751E1366B46D4563BE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 916B4F6381E621EFF48CE809 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0AC986CB1C84CF079259FA21;
+			remoteInfo = ToolsYedanVnqwy;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00A64DBFDEF59027616B0B1C /* EditTYVRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditTYVRules.swift; sourceTree = "<group>"; };
+		03EA72C6E54FE74F4B4BC8B0 /* CatalogTYV.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatalogTYV.swift; sourceTree = "<group>"; };
+		07358333BF14C35C9AE21ED1 /* BootstrapTYVScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BootstrapTYVScreen.swift; sourceTree = "<group>"; };
+		0AFB78514D0E3AB4119306D1 /* ToolsYedanVnqwyUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsYedanVnqwyUITests.swift; sourceTree = "<group>"; };
+		0CD668F67B3486E93D83137F /* ExportTYVModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportTYVModels.swift; sourceTree = "<group>"; };
+		0FC376AE5EBD07FD237A5CDC /* RecordsTYVChange.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsTYVChange.swift; sourceTree = "<group>"; };
+		11EF10F7CAA583499370CA84 /* ToolsYedanVnqwy.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ToolsYedanVnqwy.entitlements; sourceTree = "<group>"; };
+		127D39085C54428E9EE0A49F /* regions.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = regions.json; sourceTree = "<group>"; };
+		231B7759027BA8D79A850909 /* CloudTYVView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudTYVView.swift; sourceTree = "<group>"; };
+		24F55293C7A5C2FD4958F35B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		26771935B141DA93D8091F51 /* AskAIServiceTYV.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AskAIServiceTYV.swift; sourceTree = "<group>"; };
+		3E7F1E09A833FC9FF2A9CF37 /* RecordsTYVFeature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsTYVFeature.swift; sourceTree = "<group>"; };
+		4A1D5E2940C7C83C5C4CF010 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4B64086AA84BA907D962989B /* QRCodeTYVView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRCodeTYVView.swift; sourceTree = "<group>"; };
+		4C8ADC815D4F7BD7AB15A8C3 /* EditorTYVScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorTYVScreen.swift; sourceTree = "<group>"; };
+		4E226384840315D4C919BF8D /* CropTYVView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CropTYVView.swift; sourceTree = "<group>"; };
+		5336C94973470618BE073C4C /* RecordsTYVSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsTYVSnapshot.swift; sourceTree = "<group>"; };
+		57EBC7B3FA54E99669751033 /* AppTYVActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTYVActions.swift; sourceTree = "<group>"; };
+		5BDE484A81ABEC77748DC93A /* FeatureTYVAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureTYVAPI.swift; sourceTree = "<group>"; };
+		691FBC27A221B8B0DAAE1D02 /* RecordsTYVRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsTYVRecord.swift; sourceTree = "<group>"; };
+		6B69FB8E1BFF0C736BC51733 /* SubscriptionTYVModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionTYVModel.swift; sourceTree = "<group>"; };
+		6C96F1684CF3C83FE698B72A /* AppTYVModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTYVModel.swift; sourceTree = "<group>"; };
+		762EA7863D169DC2CAB37839 /* ScannerTYVView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerTYVView.swift; sourceTree = "<group>"; };
+		7721CECF3708CCF437177165 /* TextAndSignatureTYVView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextAndSignatureTYVView.swift; sourceTree = "<group>"; };
+		78D6F9FD130CFFE1D664D02D /* OnboardingTYVView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingTYVView.swift; sourceTree = "<group>"; };
+		7AD1731A8BAB3CAC20031061 /* RecordsTYVAssembly.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsTYVAssembly.swift; sourceTree = "<group>"; };
+		7E81457C6EB182E5D7E86EFA /* fonts.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = fonts.plist; sourceTree = "<group>"; };
+		7F71E60766FAC0C1695B3CD5 /* PagingReorderTYVView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PagingReorderTYVView.swift; sourceTree = "<group>"; };
+		83B6CE554F188999D1366057 /* OCRTYVView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRTYVView.swift; sourceTree = "<group>"; };
+		85D0539006956F28D255830B /* PreferencesTYV.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesTYV.swift; sourceTree = "<group>"; };
+		861C42A7CB587B42B9702DA9 /* MainTYVShellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTYVShellView.swift; sourceTree = "<group>"; };
+		870EB73FE3C87AA61CCBA39A /* FunctionalTYVCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FunctionalTYVCore.swift; sourceTree = "<group>"; };
+		90D37342D2D1364F3D184D54 /* EraserTYVView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EraserTYVView.swift; sourceTree = "<group>"; };
+		924267DDF19389A598B1572D /* ImportTYVSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportTYVSheet.swift; sourceTree = "<group>"; };
+		9B1B66FA429E1C8F47384EFB /* ToolsYedanVnqwyUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ToolsYedanVnqwyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A0D09D990D38AD69013E294B /* PaywallTYVView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallTYVView.swift; sourceTree = "<group>"; };
+		A13702DD1DBD741B96EDDB2D /* RecordsTYVRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsTYVRepository.swift; sourceTree = "<group>"; };
+		B35DF9E1A6A63E8A6BA6FB81 /* ShareTYVView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareTYVView.swift; sourceTree = "<group>"; };
+		B4F2AEE63F4175ED6A99A470 /* TYVLaunchOptions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TYVLaunchOptions.swift; sourceTree = "<group>"; };
+		B5B3D63C213B3773B4E30D93 /* FileTYVStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileTYVStorage.swift; sourceTree = "<group>"; };
+		B607F9ED67A5F0C89DB79EC8 /* DiskTYVEnvelope.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiskTYVEnvelope.swift; sourceTree = "<group>"; };
+		B7A1185D7D46102008BF88C5 /* languages.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = languages.json; sourceTree = "<group>"; };
+		B8A3F182D7EBBAA2C34EBE09 /* PreviewTYVWorkspace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewTYVWorkspace.swift; sourceTree = "<group>"; };
+		BCDA7002B60C1F837F0FC06A /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		C399FB838E17DFF1D68D492A /* ToolsYedanVnqwy.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ToolsYedanVnqwy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C76DB3520D50E2918EEA7B9C /* SettingsTYVView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsTYVView.swift; sourceTree = "<group>"; };
+		D880F8B8419E0B3EBD92F9DF /* FilterTYVView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterTYVView.swift; sourceTree = "<group>"; };
+		D9797EA58AF95CBF1A245A6D /* ToolsYedanVnqwyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsYedanVnqwyApp.swift; sourceTree = "<group>"; };
+		E25E6DBAF7B147F66A1E3057 /* colors.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = colors.plist; sourceTree = "<group>"; };
+		E4D8FC1D2FF901D1CA8F42E4 /* SaveTYVEffect.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveTYVEffect.swift; sourceTree = "<group>"; };
+		E6EA0AE901284A1304B0ECD8 /* ThemeTYV.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeTYV.swift; sourceTree = "<group>"; };
+		E93F4719FB9117BC6C0AAA79 /* RemoteTYVRecords.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteTYVRecords.swift; sourceTree = "<group>"; };
+		EAFFF2C55BDCE76C14C1AEB4 /* TYVLocations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TYVLocations.swift; sourceTree = "<group>"; };
+		ECE18DC5C7B047D6D2725A15 /* AskAITYVView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AskAITYVView.swift; sourceTree = "<group>"; };
+		F51DFA0C22A5A21BE0E12C0F /* ToolsTYVView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsTYVView.swift; sourceTree = "<group>"; };
+		F697E0D58573917AAAEAD59A /* ImageTYVRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageTYVRenderer.swift; sourceTree = "<group>"; };
+		F9C0B0D0CE7E10ADB21EADBF /* ToolsYedanVnqwy.storekit */ = {isa = PBXFileReference; path = ToolsYedanVnqwy.storekit; sourceTree = "<group>"; };
+		FD7155DDA4EE794A8F718604 /* AppTYVError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTYVError.swift; sourceTree = "<group>"; };
+		FD8F91EB0A06C7616DF14ED6 /* IDCardTYVView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IDCardTYVView.swift; sourceTree = "<group>"; };
+		FEE40940BD722C6B4DF61D8D /* RecordTYVFileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordTYVFileStore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0D61695E24396E016BE3039C /* ApplicationRoot */ = {
+			isa = PBXGroup;
+			children = (
+				7AD1731A8BAB3CAC20031061 /* RecordsTYVAssembly.swift */,
+				D9797EA58AF95CBF1A245A6D /* ToolsYedanVnqwyApp.swift */,
+			);
+			path = ApplicationRoot;
+			sourceTree = "<group>";
+		};
+		16066DCA25EF8D2811E1BB9B /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				0AFB78514D0E3AB4119306D1 /* ToolsYedanVnqwyUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		18DCDDD50087BC99EEBB5197 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C399FB838E17DFF1D68D492A /* ToolsYedanVnqwy.app */,
+				9B1B66FA429E1C8F47384EFB /* ToolsYedanVnqwyUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2AEC3C34AEBDE87BD741AEE6 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				0D61695E24396E016BE3039C /* ApplicationRoot */,
+				8E78E5D8CFEE749F0C13AC8C /* BusinessModels */,
+				A294A968C311F5C5B4B13D75 /* EffectPlans */,
+				878D652F52955CF264872825 /* ImperativeShell */,
+				52D7EB82897C4282E55851B1 /* Networking */,
+				4BC76612B3D985C695FCBCDF /* Persistence */,
+				897C711C4CA46D2E06BBAABA /* Presentation */,
+				BFC396A447C7CF0592B96336 /* PureBusiness */,
+				EE218621A0FA42ABCFF623DE /* Resources */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		4BA20D3828FAEE40FC9CAEA3 /* Environments */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Environments;
+			sourceTree = "<group>";
+		};
+		4BC76612B3D985C695FCBCDF /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				B607F9ED67A5F0C89DB79EC8 /* DiskTYVEnvelope.swift */,
+				B5B3D63C213B3773B4E30D93 /* FileTYVStorage.swift */,
+				EAFFF2C55BDCE76C14C1AEB4 /* TYVLocations.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		52D7EB82897C4282E55851B1 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				26771935B141DA93D8091F51 /* AskAIServiceTYV.swift */,
+				E93F4719FB9117BC6C0AAA79 /* RemoteTYVRecords.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		878D652F52955CF264872825 /* ImperativeShell */ = {
+			isa = PBXGroup;
+			children = (
+				F697E0D58573917AAAEAD59A /* ImageTYVRenderer.swift */,
+				3E7F1E09A833FC9FF2A9CF37 /* RecordsTYVFeature.swift */,
+				FEE40940BD722C6B4DF61D8D /* RecordTYVFileStore.swift */,
+			);
+			path = ImperativeShell;
+			sourceTree = "<group>";
+		};
+		897C711C4CA46D2E06BBAABA /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				57EBC7B3FA54E99669751033 /* AppTYVActions.swift */,
+				6C96F1684CF3C83FE698B72A /* AppTYVModel.swift */,
+				ECE18DC5C7B047D6D2725A15 /* AskAITYVView.swift */,
+				07358333BF14C35C9AE21ED1 /* BootstrapTYVScreen.swift */,
+				231B7759027BA8D79A850909 /* CloudTYVView.swift */,
+				4E226384840315D4C919BF8D /* CropTYVView.swift */,
+				4C8ADC815D4F7BD7AB15A8C3 /* EditorTYVScreen.swift */,
+				90D37342D2D1364F3D184D54 /* EraserTYVView.swift */,
+				D880F8B8419E0B3EBD92F9DF /* FilterTYVView.swift */,
+				FD8F91EB0A06C7616DF14ED6 /* IDCardTYVView.swift */,
+				924267DDF19389A598B1572D /* ImportTYVSheet.swift */,
+				861C42A7CB587B42B9702DA9 /* MainTYVShellView.swift */,
+				83B6CE554F188999D1366057 /* OCRTYVView.swift */,
+				78D6F9FD130CFFE1D664D02D /* OnboardingTYVView.swift */,
+				7F71E60766FAC0C1695B3CD5 /* PagingReorderTYVView.swift */,
+				A0D09D990D38AD69013E294B /* PaywallTYVView.swift */,
+				85D0539006956F28D255830B /* PreferencesTYV.swift */,
+				B8A3F182D7EBBAA2C34EBE09 /* PreviewTYVWorkspace.swift */,
+				4B64086AA84BA907D962989B /* QRCodeTYVView.swift */,
+				762EA7863D169DC2CAB37839 /* ScannerTYVView.swift */,
+				C76DB3520D50E2918EEA7B9C /* SettingsTYVView.swift */,
+				B35DF9E1A6A63E8A6BA6FB81 /* ShareTYVView.swift */,
+				6B69FB8E1BFF0C736BC51733 /* SubscriptionTYVModel.swift */,
+				7721CECF3708CCF437177165 /* TextAndSignatureTYVView.swift */,
+				E6EA0AE901284A1304B0ECD8 /* ThemeTYV.swift */,
+				F51DFA0C22A5A21BE0E12C0F /* ToolsTYVView.swift */,
+				B4F2AEE63F4175ED6A99A470 /* TYVLaunchOptions.swift */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		8E78E5D8CFEE749F0C13AC8C /* BusinessModels */ = {
+			isa = PBXGroup;
+			children = (
+				FD7155DDA4EE794A8F718604 /* AppTYVError.swift */,
+				03EA72C6E54FE74F4B4BC8B0 /* CatalogTYV.swift */,
+				00A64DBFDEF59027616B0B1C /* EditTYVRules.swift */,
+				0CD668F67B3486E93D83137F /* ExportTYVModels.swift */,
+				5BDE484A81ABEC77748DC93A /* FeatureTYVAPI.swift */,
+				0FC376AE5EBD07FD237A5CDC /* RecordsTYVChange.swift */,
+				691FBC27A221B8B0DAAE1D02 /* RecordsTYVRecord.swift */,
+				A13702DD1DBD741B96EDDB2D /* RecordsTYVRepository.swift */,
+				5336C94973470618BE073C4C /* RecordsTYVSnapshot.swift */,
+			);
+			path = BusinessModels;
+			sourceTree = "<group>";
+		};
+		9E61B6F46DA6B5F45E3C5D12 = {
+			isa = PBXGroup;
+			children = (
+				F9C0B0D0CE7E10ADB21EADBF /* ToolsYedanVnqwy.storekit */,
+				2AEC3C34AEBDE87BD741AEE6 /* Sources */,
+				16066DCA25EF8D2811E1BB9B /* UITests */,
+				18DCDDD50087BC99EEBB5197 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A294A968C311F5C5B4B13D75 /* EffectPlans */ = {
+			isa = PBXGroup;
+			children = (
+				870EB73FE3C87AA61CCBA39A /* FunctionalTYVCore.swift */,
+			);
+			path = EffectPlans;
+			sourceTree = "<group>";
+		};
+		BFC396A447C7CF0592B96336 /* PureBusiness */ = {
+			isa = PBXGroup;
+			children = (
+				E4D8FC1D2FF901D1CA8F42E4 /* SaveTYVEffect.swift */,
+			);
+			path = PureBusiness;
+			sourceTree = "<group>";
+		};
+		EE218621A0FA42ABCFF623DE /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				4A1D5E2940C7C83C5C4CF010 /* Assets.xcassets */,
+				E25E6DBAF7B147F66A1E3057 /* colors.plist */,
+				7E81457C6EB182E5D7E86EFA /* fonts.plist */,
+				24F55293C7A5C2FD4958F35B /* Info.plist */,
+				B7A1185D7D46102008BF88C5 /* languages.json */,
+				BCDA7002B60C1F837F0FC06A /* Localizable.xcstrings */,
+				127D39085C54428E9EE0A49F /* regions.json */,
+				11EF10F7CAA583499370CA84 /* ToolsYedanVnqwy.entitlements */,
+				4BA20D3828FAEE40FC9CAEA3 /* Environments */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0AC986CB1C84CF079259FA21 /* ToolsYedanVnqwy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9A78C897F8D61C1F0FD27766 /* Build configuration list for PBXNativeTarget "ToolsYedanVnqwy" */;
+			buildPhases = (
+				B57180B4541425CFB112A2F4 /* Sources */,
+				D1EFDCE4124A740B11386041 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ToolsYedanVnqwy;
+			packageProductDependencies = (
+			);
+			productName = ToolsYedanVnqwy;
+			productReference = C399FB838E17DFF1D68D492A /* ToolsYedanVnqwy.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8CCB4FB221E8517863C59C04 /* ToolsYedanVnqwyUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7DE59EC371DB38D8EFBFD2BA /* Build configuration list for PBXNativeTarget "ToolsYedanVnqwyUITests" */;
+			buildPhases = (
+				9423A22101AD4D816F95E6E5 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				99A497936D99835402FC56F6 /* PBXTargetDependency */,
+			);
+			name = ToolsYedanVnqwyUITests;
+			packageProductDependencies = (
+			);
+			productName = ToolsYedanVnqwyUITests;
+			productReference = 9B1B66FA429E1C8F47384EFB /* ToolsYedanVnqwyUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		916B4F6381E621EFF48CE809 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					0AC986CB1C84CF079259FA21 = {
+						ProvisioningStyle = Automatic;
+					};
+					8CCB4FB221E8517863C59C04 = {
+						TestTargetID = 0AC986CB1C84CF079259FA21;
+					};
+				};
+			};
+			buildConfigurationList = 7630FB0111802B82D1271EEC /* Build configuration list for PBXProject "ToolsYedanVnqwy" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9E61B6F46DA6B5F45E3C5D12;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 18DCDDD50087BC99EEBB5197 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0AC986CB1C84CF079259FA21 /* ToolsYedanVnqwy */,
+				8CCB4FB221E8517863C59C04 /* ToolsYedanVnqwyUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D1EFDCE4124A740B11386041 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3CE3F112F1E4980021AE3A49 /* Assets.xcassets in Resources */,
+				07EAC55C59518049B421E481 /* Localizable.xcstrings in Resources */,
+				91ADEFE36AC2A2FA5AA805FD /* ToolsYedanVnqwy.storekit in Resources */,
+				81C7D3D6B07B516A27CEFAE6 /* colors.plist in Resources */,
+				AA384273D628D4A0C3FDCAC8 /* fonts.plist in Resources */,
+				6D560E82E231E74EEE67DC41 /* languages.json in Resources */,
+				2437B0C7C536FF754CE328E8 /* regions.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9423A22101AD4D816F95E6E5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E45AE259CA65F920233E805 /* ToolsYedanVnqwyUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B57180B4541425CFB112A2F4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				17794EC54695D3FD709D15BC /* AppTYVActions.swift in Sources */,
+				15934338139EC9E2920A4D76 /* AppTYVError.swift in Sources */,
+				DCBE04A26CFC7CD1072D89C4 /* AppTYVModel.swift in Sources */,
+				DBAFCE86F3A79DD471C748EB /* AskAIServiceTYV.swift in Sources */,
+				3CBAFE8FF7ED8058392B3536 /* AskAITYVView.swift in Sources */,
+				3BF32F56D334B4C977796CD6 /* BootstrapTYVScreen.swift in Sources */,
+				4DFDC062C97D255D58CE5AE1 /* CatalogTYV.swift in Sources */,
+				E723168D96C221A937644CB9 /* CloudTYVView.swift in Sources */,
+				DE87908634FCAE0D48F064A7 /* CropTYVView.swift in Sources */,
+				76CE111079B92BBF940D8F94 /* DiskTYVEnvelope.swift in Sources */,
+				C5040B149426F4F2B47EC636 /* EditTYVRules.swift in Sources */,
+				C6CDFEC702BDFA4B25EA7EE9 /* EditorTYVScreen.swift in Sources */,
+				491ABFF1DAEA902B1F9721E3 /* EraserTYVView.swift in Sources */,
+				8D868E244511AF9D6CFF808E /* ExportTYVModels.swift in Sources */,
+				222C075A5FFC1D9DF03FA2D5 /* FeatureTYVAPI.swift in Sources */,
+				D5DA438E7BDC21911FF03050 /* FileTYVStorage.swift in Sources */,
+				085FD50C7F75AF17EE5706D9 /* FilterTYVView.swift in Sources */,
+				870B4C8A05C9901D8477A6DC /* FunctionalTYVCore.swift in Sources */,
+				7D8F743FAA81D2B48ECA880D /* IDCardTYVView.swift in Sources */,
+				0A69567BAA054E6F2253F13F /* ImageTYVRenderer.swift in Sources */,
+				BF4744B4A16E85BDE0640932 /* ImportTYVSheet.swift in Sources */,
+				943FDDBA98DF2DA0A2733137 /* MainTYVShellView.swift in Sources */,
+				2F5F924AC0A8997804370C83 /* OCRTYVView.swift in Sources */,
+				C9A6D02C86FFF1F732ADDDBE /* OnboardingTYVView.swift in Sources */,
+				99DBE2E3EA1F772982240981 /* PagingReorderTYVView.swift in Sources */,
+				05F91C539DA915FF706B3D65 /* PaywallTYVView.swift in Sources */,
+				44432BFB0F2B96D8A642FA86 /* PreferencesTYV.swift in Sources */,
+				98AA965675ED237907822815 /* PreviewTYVWorkspace.swift in Sources */,
+				0A4FE34AD5143730BCA4A4C5 /* QRCodeTYVView.swift in Sources */,
+				69B5864ABAE2D3EC4B5A73D1 /* RecordTYVFileStore.swift in Sources */,
+				19B97D2E6841B938E24F0436 /* RecordsTYVAssembly.swift in Sources */,
+				8B0E324136B7B97449538B2D /* RecordsTYVChange.swift in Sources */,
+				A7656E9144FD64A74E052C3F /* RecordsTYVFeature.swift in Sources */,
+				100268E378FD9798AD40EC24 /* RecordsTYVRecord.swift in Sources */,
+				87157752017A21EF5B99A50D /* RecordsTYVRepository.swift in Sources */,
+				1EFDE7D34AD860FBB2033BB1 /* RecordsTYVSnapshot.swift in Sources */,
+				95384C048DDA376EAC17B223 /* RemoteTYVRecords.swift in Sources */,
+				1A67B59B4F816CED396E8425 /* SaveTYVEffect.swift in Sources */,
+				72B12C28E238E51FE76EDF56 /* ScannerTYVView.swift in Sources */,
+				407FB01B2D01F88A7C82A6D4 /* SettingsTYVView.swift in Sources */,
+				09B69625FD351DAE7F0EE335 /* ShareTYVView.swift in Sources */,
+				15494FDD2C9D78D7F100C896 /* SubscriptionTYVModel.swift in Sources */,
+				52D34717FFA4AD2DBBDB7B47 /* TYVLaunchOptions.swift in Sources */,
+				E58337C46BD7B7C43AC6DE5B /* TYVLocations.swift in Sources */,
+				9B15730EF9D813CE710E6CFA /* TextAndSignatureTYVView.swift in Sources */,
+				1D9594DEE1587E8526D8AE7B /* ThemeTYV.swift in Sources */,
+				C87DEE7F9EFE82C6F14FE788 /* ToolsTYVView.swift in Sources */,
+				4A2D89E5999E5519694FDAE6 /* ToolsYedanVnqwyApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		99A497936D99835402FC56F6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0AC986CB1C84CF079259FA21 /* ToolsYedanVnqwy */;
+			targetProxy = 3F9B9F751E1366B46D4563BE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2018267A4B907C68EC111998 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/Resources/ToolsYedanVnqwy.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sources/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8AC506AD79C4BD9810742A44 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = ToolsYedanVnqwy;
+			};
+			name = Debug;
+		};
+		987F760DF590547BDE6F36C8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_LANGUAGE = "zh-Hans";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_CFBundleVersion = "$(CURRENT_PROJECT_VERSION)";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.scan.convert.halo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		9D9DDD7611B4918B773D3D27 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = ToolsYedanVnqwy;
+			};
+			name = Release;
+		};
+		D14E89924164624B61FDADBA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/Resources/ToolsYedanVnqwy.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sources/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		D6EB81F70B5C38D1498E350A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_LANGUAGE = "zh-Hans";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_CFBundleVersion = "$(CURRENT_PROJECT_VERSION)";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.scan.convert.halo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7630FB0111802B82D1271EEC /* Build configuration list for PBXProject "ToolsYedanVnqwy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D6EB81F70B5C38D1498E350A /* Debug */,
+				987F760DF590547BDE6F36C8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7DE59EC371DB38D8EFBFD2BA /* Build configuration list for PBXNativeTarget "ToolsYedanVnqwyUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8AC506AD79C4BD9810742A44 /* Debug */,
+				9D9DDD7611B4918B773D3D27 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9A78C897F8D61C1F0FD27766 /* Build configuration list for PBXNativeTarget "ToolsYedanVnqwy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2018267A4B907C68EC111998 /* Debug */,
+				D14E89924164624B61FDADBA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 916B4F6381E621EFF48CE809 /* Project object */;
+}

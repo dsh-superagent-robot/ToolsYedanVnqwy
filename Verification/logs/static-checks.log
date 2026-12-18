@@ -1,0 +1,116 @@
+## 架构文件清单
+OK Sources/ApplicationRoot/ToolsYedanVnqwyApp.swift
+OK Sources/ApplicationRoot/RecordsTYVAssembly.swift
+OK Sources/BusinessModels/RecordsTYVRecord.swift
+OK Sources/BusinessModels/RecordsTYVChange.swift
+OK Sources/BusinessModels/RecordsTYVSnapshot.swift
+OK Sources/BusinessModels/AppTYVError.swift
+OK Sources/BusinessModels/EditTYVRules.swift
+OK Sources/BusinessModels/RecordsTYVRepository.swift
+OK Sources/BusinessModels/FeatureTYVAPI.swift
+OK Sources/PureBusiness/SaveTYVEffect.swift
+OK Sources/EffectPlans/FunctionalTYVCore.swift
+OK Sources/ImperativeShell/RecordsTYVFeature.swift
+OK Sources/Persistence/DiskTYVEnvelope.swift
+OK Sources/Persistence/FileTYVStorage.swift
+OK Sources/Networking/RemoteTYVRecords.swift
+OK Sources/Presentation/PreviewTYVWorkspace.swift
+OK Sources/Presentation/EditorTYVScreen.swift
+OK Sources/Presentation/BootstrapTYVScreen.swift
+OK Sources/Resources/Info.plist
+OK Sources/Resources/Localizable.xcstrings
+OK Sources/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png
+
+## 设备家族与签名
+[1]6
+
+## 账号/登录入口检索（预期为空）
+Sources/Presentation/SettingsTYVView.swift:832:                "iCloud 备份仅在你主动开启并已登录系统 iCloud 账号时使用系统云盘能力，用于保存你选择的文档导出文件。",
+
+## AI 照片工具 / 第三方云盘检索（预期无入口）
+
+## GPT 模型检索（预期为空）
+
+## 统一打点事件 60301-60313
+Sources/Presentation/AskAITYVView.swift:184:eventIDTYV: 60301
+Sources/Presentation/AskAITYVView.swift:441:eventIDTYV: 60313
+Sources/Presentation/AskAITYVView.swift:525:eventIDTYV: 60304
+Sources/Presentation/AskAITYVView.swift:61:eventIDTYV: 60302
+Sources/Presentation/AskAITYVView.swift:675:eventIDTYV: 60306
+Sources/Presentation/AskAITYVView.swift:725:eventIDTYV: 60307
+Sources/Presentation/AskAITYVView.swift:744:eventIDTYV: 60308
+Sources/Presentation/AskAITYVView.swift:75:eventIDTYV: 60305
+Sources/Presentation/AskAITYVView.swift:754:eventIDTYV: 60310
+Sources/Presentation/AskAITYVView.swift:769:eventIDTYV: 60309
+Sources/Presentation/AskAITYVView.swift:777:eventIDTYV: 60311
+Sources/Presentation/AskAITYVView.swift:781:eventIDTYV: 60312
+Sources/Presentation/AskAITYVView.swift:91:eventIDTYV: 60305
+
+## 字体/颜色/纸张/语言资源计数
+fonts 25 premium 15 free 10
+colors 7 ['color_wheel', '#000000', '#FFFFFF', '#FF0006', '#0077ED', '#FABC12', '#78C729']
+languages 12
+regions 85
+
+## 扩展白名单校验结果
+{
+  "version": 1,
+  "status": "passed",
+  "app": "DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app",
+  "mainBundleId": "com.scan.convert.halo",
+  "expectedMainBundleId": "com.scan.convert.halo",
+  "mainDeviceFamily": [
+    1
+  ],
+  "extensions": [],
+  "errors": []
+}
+
+## 资源/文件排除检查
+.gitignore:23:/DerivedData/	DerivedData
+
+## API 快照完整性（SHA-256 与清单一致）
+媒体/阿里OSS-CocoaPods接入指南.md OK
+其他/挽留体系.md OK
+其他/AI问答.md OK
+
+## 默认签名配置模拟器构建
+** BUILD SUCCEEDED **
+
+exit=0 (logs/build-default-signing.log)
+
+## 变量临时禁签仅为模拟器验证命令参数，不在工程配置中
+project.yml / xcodeproj 无 CODE_SIGNING_ALLOWED=NO 或 CODE_SIGNING_REQUIRED=NO；默认模拟器构建已成功。
+
+## UI 测试环境
+iPhone 16 Pro (iOS 18.2, id C77C9031-1D55-4C92-83DF-0300CFC22F42)
+command: xcodebuild test-without-building ... -resultBundlePath /tmp/uitest.xcresult CODE_SIGNING_ALLOWED=NO
+
+## 最终 Debug / Release 构建
+** TEST BUILD SUCCEEDED **
+
+** BUILD SUCCEEDED **
+
+
+## 最终 UI 测试结果
+	 Executed 1 test, with 0 failures (0 unexpected) in 87.124 (87.127) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 87.124 (87.128) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 87.124 (87.129) seconds
+
+## 最终扩展校验
+{
+  "version": 1,
+  "status": "passed",
+  "app": "DerivedData/Build/Products/Debug-iphonesimulator/ToolsYedanVnqwy.app",
+  "mainBundleId": "com.scan.convert.halo",
+  "expectedMainBundleId": "com.scan.convert.halo",
+  "mainDeviceFamily": [
+    1
+  ],
+  "extensions": [],
+  "errors": []
+}
+
+## 构建产物 Info.plist
+[1]com.scan.convert.halo
+PDF扫描
