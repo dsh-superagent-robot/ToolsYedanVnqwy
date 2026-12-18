@@ -1,0 +1,300 @@
+{
+  "version": 1,
+  "projectName": "ToolsYedanVnqwy",
+  "sourceDir": "/Users/bioc/Documents/GitHub/AITemplate/Prompt/factory/通用/API文档",
+  "inputSha256": "e35cb4618ccc9ef13ec34dbf019cad9c6984da545aad21579e559b97329922c9",
+  "files": [
+    {
+      "path": "媒体/阿里OSS-CocoaPods接入指南.md",
+      "sha256": "dcfe2d0b5dc2f7bbe33260e688d93207d52f0ac008e139cf3efc0114b6976060"
+    },
+    {
+      "path": "其他/挽留体系.md",
+      "sha256": "6d512ed6704248d33269e7e5be0f3dadcc17da7647da25fbd6f77e10cdafb04d"
+    },
+    {
+      "path": "其他/AI问答.md",
+      "sha256": "6fa7f03606c68041b4825582381d8b5cec189b81de6c8a488dd73a1377d1849a"
+    }
+  ],
+  "mapping": {
+    "mappings": [
+      {
+        "requirement": "【req-6，需求 L1562–L1828】R-AIPT-10 工具作业流程「上传→作业→轮询」中的图片上传与结果文件存取",
+        "reason": "该流程在远端作业前需要上传图片；此文档提供 Pod 依赖、鉴权配置与上传调用，属于公共上传依赖。作业创建与轮询接口见 unmatched。",
+        "documents": [
+          "媒体/阿里OSS-CocoaPods接入指南.md"
+        ]
+      },
+      {
+        "requirement": "【req-7，需求 L1829–L2285】§20.1–20.7（R-ASKAI-01～30）Ask AI 文档问答：来源接入、加载、问答、历史、额度与错误提示",
+        "reason": "AI问答.md 提供 AI 提问、通用解密与第三方配置获取；非SSE版提供普通 HTTP 同能力接口，可承载文档上传后的问答与回答取回。流式/非流式及文档解析覆盖范围按集中复核择一，主机与凭据按配置获取。",
+        "documents": [
+          "其他/AI问答.md"
+        ]
+      },
+      {
+        "requirement": "【req-7，需求 L1829–L2285】§19.7 R-AIPT-24、§20.7 R-ASKAI-28 识别与问答链路的图片/文档上传",
+        "reason": "两条链路均含上传阶段；该文档给出 OSS CocoaPods 接入、配置与上传用法，可作为上传公共依赖候选；实际供应商、桶、地址与凭据以集中复核及配置接口为准，不照搬示例。",
+        "documents": [
+          "媒体/阿里OSS-CocoaPods接入指南.md"
+        ]
+      },
+      {
+        "requirement": "【req-8，需求 L2286–L2591】R-SUBS-19 取消订阅流程（第22章 22.1 付费墙入口/取消挽留两页）",
+        "reason": "该文档提供订阅挽留体系接入，涵盖订阅 SDK 定位、挽留入口与统一上报入口，可作为取消挽留流程的接入依据；具体挽留与促销能力以原文为准。",
+        "documents": [
+          "其他/挽留体系.md"
+        ]
+      },
+      {
+        "requirement": "【req-10，需求 L2687–L2754】Ask AI 问答的提问/上传接口、流式与非流式响应、超时与取消（原文 2687–2754 行，D-020）",
+        "reason": "两份文档分别提供 AI 提问的流式与非流式接口、Host、通用解密及第三方配置获取，覆盖端点、鉴权与公共依赖。",
+        "documents": [
+          "其他/AI问答.md"
+        ]
+      },
+      {
+        "requirement": "【req-10，需求 L2687–L2754】五个预置动作（总结/精简/检查逻辑/缩短/完成写作）的指令模板与产出格式（原文同段，D-019）",
+        "reason": "预置动作复用同一提问接口，模板与输出需按文档请求参数和响应结构传参解析，不自建服务端或更换供应商。",
+        "documents": [
+          "其他/AI问答.md"
+        ]
+      },
+      {
+        "requirement": "【接口 媒体/阿里OSS-CocoaPods接入指南.md】R-AIPT-10 的工具作业流程包含「上传→作业→轮询」三个阶段，其中需要图片上传与结果文件存取（req-6，需求 L1562–L1828）。",
+        "reason": "AliyunOSSiOS（2.10.19+）Pod 提供上传、下载与预签名 URL；STS 临时凭证通过配置接口获取，服务主机地址取 项目信息.json 的 app.ip；作业创建与轮询见 unmatched。",
+        "documents": [
+          "媒体/阿里OSS-CocoaPods接入指南.md"
+        ]
+      },
+      {
+        "requirement": "【接口 媒体/阿里OSS-CocoaPods接入指南.md】§19.7 R-AIPT-24、§20.7 R-ASKAI-28 中，识别与问答链路需要图片或文档上传（req-7，需求 L1829–L2285）。",
+        "reason": "复用同一 OSS 上传公共依赖；按原文，可使用 Data 或文件 URL 上传。当 objectKey 传入 nil 时，以文件内容的 MD5 命名，并可加 prefix；桶、地址与凭据以配置接口和集中复核为准。",
+        "documents": [
+          "媒体/阿里OSS-CocoaPods接入指南.md"
+        ]
+      },
+      {
+        "requirement": "【接口 媒体/阿里OSS-CocoaPods接入指南.md】接入文档及公共依赖",
+        "reason": "各原文片段累计确认；协议与配置按完整快照落实",
+        "documents": [
+          "媒体/阿里OSS-CocoaPods接入指南.md"
+        ]
+      },
+      {
+        "requirement": "【接口 其他/挽留体系.md】R-SUBS-19 取消订阅流程（第22章 22.1 付费墙入口/取消挽留两页，需求 L2286–L2591）",
+        "reason": "文档提供订阅 SDK、统一上报定位，以及特惠促销、延长订阅、退款挽留等接入说明；中国区退款按文档 POST 业务域名:8090/storekit/subscription/retention 调用，非中国区转 Safari。页面入口与两页结构按原需求实现；依赖业务域名、Storefront/Locale、交易 ID 与截图处理。",
+        "documents": [
+          "其他/挽留体系.md"
+        ]
+      },
+      {
+        "requirement": "【接口 其他/挽留体系.md】接入文档及公共依赖",
+        "reason": "各原文片段累计确认；协议与配置按完整快照落实",
+        "documents": [
+          "其他/挽留体系.md"
+        ]
+      },
+      {
+        "requirement": "【接口 其他/AI问答.md】§20.1–20.4（R-ASKAI-01～12）Ask AI 问答主体：配置获取、文字或图文提问、多轮历史回传（L1829–L2285）",
+        "reason": "原文提供 third-party/config/:type 的 guid+ts 签名与 AES-256-CBC 解密、OpenAI 兼容 Chat Completions 请求；图文经 OSS 上传取 URL，主机与凭据按项目信息及配置接口，不写死。",
+        "documents": [
+          "其他/AI问答.md",
+          "媒体/阿里OSS-CocoaPods接入指南.md"
+        ]
+      },
+      {
+        "requirement": "【接口 其他/AI问答.md】§20.5–20.6（R-ASKAI-13～22）流式回答展示、深度思考、超时取消与失败重试（L2687–L2754，D-020）",
+        "reason": "原文规定按 UTF-8 字节分帧保留空行、reasoning_content 与 content 分流、[DONE] 与 finish_reason 判定；content 非空才算成功，length 空正文可加倍 max_tokens 重试一次。",
+        "documents": [
+          "其他/AI问答.md"
+        ]
+      },
+      {
+        "requirement": "【接口 其他/AI问答.md】§20.6–20.7 诊断记录与错误分类（L2687–L2754，D-020；AI问答.md L366–370）",
+        "reason": "原文要求记录 max_tokens、finish_reason、reasoning/content 字符数及最终错误类型，不记录用户原文、完整回答或 API Key；错误分区 SSE 解析失败、HTTP 非 2xx、空内容、配置获取失败。",
+        "documents": [
+          "其他/AI问答.md"
+        ]
+      },
+      {
+        "requirement": "【接口 其他/AI问答.md】§20.7（R-ASKAI-23～30）五个预置动作：总结、精简、检查逻辑、缩短、完成写作（L2687–L2754，D-019）",
+        "reason": "预置动作复用同一 Chat Completions 端点及鉴权、解密链路；原文未固定模板，指令与产出格式由客户端按需求构造 messages，不新建服务端或更换供应商。",
+        "documents": [
+          "其他/AI问答.md"
+        ]
+      },
+      {
+        "requirement": "【接口 其他/AI问答.md】接入文档及公共依赖",
+        "reason": "各原文片段累计确认；协议与配置按完整快照落实",
+        "documents": [
+          "其他/AI问答.md",
+          "媒体/阿里OSS-CocoaPods接入指南.md"
+        ]
+      }
+    ],
+    "unmatched": [
+      "【req-1，需求 L1–L308】本块无需 API 接入，按原需求本地实现",
+      "【req-2，需求 L309–L584】本块无需 API 接入，按原需求在本地实现",
+      "【req-3，需求 L585–L881】本块无需 API 接入，按原需求本地实现",
+      "【req-4，需求 L882–L1227】橡皮、文字/水印、签名与证件扫描都是本地画布与编辑能力，无需 API 接入，按原需求本地实现。",
+      "【req-4，需求 L882–L1227】OCR 远端识别所需的图像上传、任务状态轮询、文本或 HTML 结果获取尚无匹配接入文档，需按项目自备服务与协议接入，不能因此移除功能。",
+      "【req-5，需求 L1228–L1561】R-IDC-04 的保存事件上报：带证件 9/护照 10 模式编号及文档数量，但无对应事件上报接口或字段映射依据。",
+      "【req-5，需求 L1228–L1561】R-IDC-05 的证件/护照订阅权益判定与 id_scan_screen_view 曝光上报：无对应订阅权益或统计上报接入文档。",
+      "【req-5，需求 L1228–L1561】本块其余证件编辑保存、二维码扫描与历史、分页排版/合并拆分/压缩及 PDF 设置生成，无需 API 接入，按原需求本地实现。",
+      "【req-6，需求 L1562–L1828】R-AIPT-09~R-AIPT-17 照片工具的作业创建、状态轮询与结果下载接口：当前索引中没有对应文档，待集中复核原文，不猜测参数。",
+      "【req-6，需求 L1562–L1828】PDF 设置、页码、水印、导出与分享、保存到相册、保存到文件、打印均为本地或系统能力，无需 API 接入，按原需求本地实现。",
+      "【req-7，需求 L1829–L2285】§19.6–19.7 R-AIPT-22/24 五项识别工具（卡路里、植物、数学、穿搭、家居装饰）：原文仅给响应样本，端点、鉴权及上传/写图/启动/查询/下载协议要求新项目自备，文档库无对应接口文档。",
+      "【req-7，需求 L1829–L2285】§21.1–21.3 云备份的 Google Drive/OneDrive 授权与同步：文档库无 GoogleSignIn、OneDriveSDK 的接入文档、版本及凭据配置；iCloud 连接态可用系统 ubiquity 能力实现。",
+      "【req-8，需求 L2286–L2591】云备份与云服务商授权/同步（R-CLOUD-18~R-CLOUD-24：iCloud 容器、OneDriveSDK、GoogleSignIn、Drive REST、OAuth2 及自备 client id/redirect URI）尚无匹配接入文档与配置来源，暂不能确定接入方式和凭据获取，不作为删除依据。",
+      "【req-8，需求 L2286–L2591】本块其余设置项、本地偏好、额度和 StoreKit 购买/恢复属系统或本地能力，无需业务 API 接入，按原需求本地实现。",
+      "【req-9，需求 L2592–L2686】本块无需 API 接入，按原需求本地实现",
+      "【req-10，需求 L2687–L2754】AI 照片工具（D-001–D-014）的上传→作业→轮询接口、免费额度下发与结果字段：候选索引无匹配文档，接入依据待 API 快照原文复核，暂不伪造端点与参数。",
+      "【req-10，需求 L2687–L2754】相机扫描与检测（D-034–D-062）：本块无需 API 接入，按原需求本地实现。",
+      "【req-11，需求 L2755–L2819】本块无需 API 接入，按原需求本地实现",
+      "【req-12，需求 L2820–L2871】本块无需 API 接入，按原需求在本地实现：D-128～D-179 都是文档库、证件扫描、裁剪旋转、滤镜与去畸变等本地功能在实现上待定的决策项，未涉及外部 HTTP、SDK 或模型下载接入。",
+      "【req-13，需求 L2872–L2936】OCR 识别（D-209–D-220）：上传、状态轮询和失败码属于外部服务；索引中没有对应的接口文档，因此暂无接入依据；额度、语言和结果展示先按本地实现。",
+      "【req-13，需求 L2872–L2936】文档上传（D-192）：上传时机和服务契约尚未明确，并且没有对应的接口文档，因此暂不接入云端上传；不得据此删除导入功能。",
+      "【req-14，需求 L2937–L3009】本块无需 API 接入，按原需求本地实现",
+      "【req-15，需求 L3010–L3144】本块无需 API 接入，按原需求本地实现：第 25 章决策表（D-318～D-326）涉及的 Widget、Control Widget、实时活动、App Intent、分享、保存、提取文字扩展，均在 27.1 中明确排除；第 26 章的 R-CFG-01～08、10、14～18 都是项目侧配置或文案改写，不涉及接口。",
+      "【req-15，需求 L3010–L3144】影响接入的未明确条件：R-CFG-09 云服务凭据与 R-CFG-11～13 OCR、AI 识别、问答服务地址尚未提供，留待后续章节集中确定，本块不猜测端点或参数。",
+      "【接口 媒体/阿里OSS-CocoaPods接入指南.md】R-AIPT-10 的远端作业创建与轮询接口不在本文档范围内，需另行匹配接口原文后接入，不据此删除功能。",
+      "【接口 媒体/阿里OSS-CocoaPods接入指南.md】R-AIPT-24、R-ASKAI-28 的识别或问答服务端接口不在本文档范围内，需另行匹配接口原文。",
+      "【接口 其他/AI问答.md】文档上传、解析、切片与检索的文档库服务端能力：本片原文仅覆盖文字与图片问答，无对应端点或参数。",
+      "【接口 其他/AI问答.md】服务端会话历史与额度查询或扣减接口：原文明确历史由客户端维护，未定义额度接口。",
+      "【接口 其他/AI问答.md】非流式同能力接口：其他/AI问答非SSE版.md 未纳入本次复核，端点与响应结构待核实，暂不作为接入依据。",
+      "【req-7，需求 L1829–L2285】§20.1–20.7（R-ASKAI-01～30）Ask AI 文档问答：来源接入、加载、问答、历史、额度与错误提示：候选 其他/AI问答非SSE版.md 未采用，功能仍须按原需求实现，不构成删除授权；具体原因见该文档的复核记录",
+      "【req-10，需求 L2687–L2754】Ask AI 问答的提问/上传接口、流式与非流式响应、超时与取消（原文 2687–2754 行，D-020）：候选 其他/AI问答非SSE版.md 未采用，功能仍须按原需求实现，不构成删除授权；具体原因见该文档的复核记录"
+    ],
+    "conflicts": [
+      {
+        "requirement": "【req-1，需求 L1–L308】R-ONB-06～R-ONB-15 注册、登录与第三方账号",
+        "document": "AGENTS.md",
+        "detail": "固定规则禁止应用账号登录、注册及第三方登录，需移除邮箱、Google、Apple 登录入口与认证依赖，不能按原文接入身份服务。",
+        "source": "project-rule"
+      },
+      {
+        "requirement": "【req-1，需求 L1–L308】R-ONB-01～R-ONB-04、R-ONB-17 引导流程与页数",
+        "document": "AGENTS.md",
+        "detail": "固定规则要求首次引导固定 3 页（2 页功能 + 1 页订阅），原文为 7 页基础并按开关增减且含注册页插入；引导页数须按 3 页实现，不接入原文可变页数逻辑。",
+        "source": "project-rule"
+      },
+      {
+        "requirement": "【req-6，需求 L1562–L1828】R-AIPT-08 结果锁定转购买并在完成回调恢复待办动作",
+        "document": "AGENTS.md",
+        "detail": "完成回调可能在关闭、取消或失败时恢复动作，与订阅拦截规则冲突；仅购买或恢复成功后可一次性续接。",
+        "source": "project-rule"
+      },
+      {
+        "requirement": "【req-6，需求 L1562–L1828】R-SHRE-20 未满足条件转购买弹窗（模态样式 6）",
+        "document": "AGENTS.md",
+        "detail": "样式 6 为非全屏模态，与订阅页全屏展示及关闭按钮位于安全区的规则冲突，接入时须全屏呈现。",
+        "source": "project-rule"
+      },
+      {
+        "requirement": "【req-7，需求 L1829–L2285】§21.1/21.3 R-CLOUD-03/06/08 云备份 Google Drive/OneDrive 授权登录",
+        "document": "AGENTS.md",
+        "detail": "需求要求以 GoogleSignIn/OneDriveSDK 完成第三方账号授权后同步云备份，与固定规则“不实现任何应用账号登录、注册或第三方登录（包括 Google）”冲突；云盘 OAuth 是否属于禁用范围需明确，不能静默接入。",
+        "source": "project-rule"
+      },
+      {
+        "requirement": "【req-8，需求 L2286–L2591】设置页账号与订阅相关行（R-SETT-15）",
+        "document": "AGENTS.md",
+        "detail": "需求要求设置页包含 Sign In/Sign Out、删除账号及密码确认等账号能力；固定规则禁止任何应用账号登录、注册、退出与账号注销入口及文案，需移除该部分，仅保留订阅与恢复购买。",
+        "source": "project-rule"
+      },
+      {
+        "requirement": "【req-10，需求 L2687–L2754】D-019/D-020 Ask AI 模板与接口",
+        "document": "其他/AI问答.md",
+        "detail": "决策表建议新项目自备服务端与鉴权、由服务端自定义模板；已选文档已规定提问接口、Host 与配置获取方式，应按文档接入 app.ip，不自建后端或更换供应商。"
+      },
+      {
+        "requirement": "【req-10，需求 L2687–L2754】D-034 扫描模式轮播项数",
+        "document": "AGENTS.md",
+        "detail": "决策表以登录态变化推断轮播项是否由配置下发，与不实现任何应用账号登录的固定规则冲突；模式集合应由本地配置或订阅权益决定，不引入登录态。",
+        "source": "project-rule"
+      },
+      {
+        "requirement": "【req-10，需求 L2687–L2754】D-041 取景框宽高比",
+        "document": "AGENTS.md",
+        "detail": "决策表要求在 iPhone 与 iPad 分别测量取景比例，与仅声明支持 iPhone（TARGETED_DEVICE_FAMILY=\"1\"）冲突；按 iPhone 尺寸适配，不照搬 iPad 配置。",
+        "source": "project-rule"
+      },
+      {
+        "requirement": "【req-13，需求 L2872–L2936】引导与账号（D-222、D-225–D-227、D-230–D-231）",
+        "document": "AGENTS.md",
+        "detail": "固定规则禁止应用账号注册或登录，也禁止 Google 或 Apple 登录；邮箱密码校验、注册回跳和注册页替换都没有接入依据，因此必须删除账号链路。",
+        "source": "project-rule"
+      },
+      {
+        "requirement": "【req-13，需求 L2872–L2936】首次引导（D-223、D-224、D-229、D-231）",
+        "document": "AGENTS.md",
+        "detail": "固定规则要求首次引导固定为 3 页（两页功能页加订阅页）；而 7 个基础页、可跳过的视频页和注册页替换方案与此冲突，因此按 3 页实现。",
+        "source": "project-rule"
+      },
+      {
+        "requirement": "【接口 媒体/阿里OSS-CocoaPods接入指南.md】上传公共依赖（R-AIPT-10、R-AIPT-24、R-ASKAI-28）",
+        "document": "媒体/阿里OSS-CocoaPods接入指南.md",
+        "detail": "原文示例把签名密钥 checkKey、bucket upload-source-12、oss-accelerate 域名及使用 8097 端口的 STS 地址写入客户端；固定规则要求主机取 app.ip、凭据经配置接口获取，因此示例值不得硬编码或照搬。"
+      },
+      {
+        "requirement": "【接口 其他/AI问答.md】文档问答的来源接入与文档解析（§20.1–20.3）",
+        "document": "其他/AI问答.md",
+        "detail": "原文只定义文字或图片 Chat Completions 与 OSS 图片上传，未提供文档上传、解析、切片或检索端点，文档类来源无法按本文件接入。"
+      },
+      {
+        "requirement": "【接口 其他/AI问答.md】会话历史与额度（§20.6–20.7）",
+        "document": "其他/AI问答.md",
+        "detail": "原文要求多轮历史由客户端维护，未定义服务端历史读写及额度查询或扣减接口，额度与相关错误提示缺少接入依据。"
+      },
+      {
+        "requirement": "【接口 其他/AI问答.md】流式与非流式响应、超时取消（D-020）",
+        "document": "其他/AI问答.md",
+        "detail": "原文仅定义 SSE 流式；非流式仅有另一份未复核文档，不能据此确定端点、请求体与响应结构，需集中复核后择一。"
+      },
+      {
+        "requirement": "【接口 其他/AI问答非SSE版.md】§20 Ask AI 问答接口、流式与非流式响应、超时与取消（D-020）",
+        "document": "其他/AI问答非SSE版.md",
+        "detail": "原文仅定义 /ai/question 提交与 /ai/answer 状态轮询，未给出 SSE/分块流式响应协议或取消接口；is_stream 仅说明服务端调用方式，不能据此实现客户端流式与取消。"
+      },
+      {
+        "requirement": "【接口 其他/AI问答非SSE版.md】§20.1–20.7 Ask AI 文档问答：来源接入、加载与问答",
+        "document": "其他/AI问答非SSE版.md",
+        "detail": "提问接口仅接受 msg 与 imageData，未定义文档上传、解析或来源引用参数；无法直接接入文档来源，仅能假定本地抽取文本后经 msg 提交，需核实长度与格式限制。"
+      },
+      {
+        "requirement": "【接口 其他/AI问答非SSE版.md】问答模型选择",
+        "document": "AGENTS.md",
+        "detail": "文档支持列表含 gpt35、gpt4、gpt4o、gpt4omini，示例默认 gpt4o；固定规则禁止 GPT 系列。接入需改用 deepseek1、doubao 或 doubao-seed-1.6，并核验其文档问答能力。",
+        "source": "project-rule"
+      }
+    ],
+    "reviews": [
+      {
+        "document": "媒体/阿里OSS-CocoaPods接入指南.md",
+        "sha256": "dcfe2d0b5dc2f7bbe33260e688d93207d52f0ac008e139cf3efc0114b6976060",
+        "status": "accepted",
+        "reason": "原文示例把签名密钥 checkKey、bucket upload-source-12、oss-accelerate 域名及使用 8097 端口的 STS 地址写入客户端；固定规则要求主机取 app.ip、凭据经配置接口获取，因此示例值不得硬编码或照搬。"
+      },
+      {
+        "document": "其他/挽留体系.md",
+        "sha256": "6d512ed6704248d33269e7e5be0f3dadcc17da7647da25fbd6f77e10cdafb04d",
+        "status": "accepted",
+        "reason": "文档提供订阅 SDK、统一上报定位，以及特惠促销、延长订阅、退款挽留等接入说明；中国区退款按文档 POST 业务域名:8090/storekit/subscription/retention 调用，非中国区转 Safari。页面入口与两页结构按原需求实现；依赖业务域名、Storefront/Locale、交易 ID 与截图处理。"
+      },
+      {
+        "document": "其他/AI问答.md",
+        "sha256": "6fa7f03606c68041b4825582381d8b5cec189b81de6c8a488dd73a1377d1849a",
+        "status": "accepted",
+        "reason": "原文只定义文字或图片 Chat Completions 与 OSS 图片上传，未提供文档上传、解析、切片或检索端点，文档类来源无法按本文件接入。"
+      },
+      {
+        "document": "其他/AI问答非SSE版.md",
+        "sha256": "fd0f5ea0a2c0ee256b3ea2235bdfa1af932f6046676773d718f7f85e22695e94",
+        "status": "rejected",
+        "reason": "原文仅定义 /ai/question 提交与 /ai/answer 状态轮询，未给出 SSE/分块流式响应协议或取消接口；is_stream 仅说明服务端调用方式，不能据此实现客户端流式与取消。"
+      }
+    ]
+  }
+}
